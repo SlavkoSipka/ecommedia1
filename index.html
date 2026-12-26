@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ecommedia: prodajni sistem za e-commerce</title>
+<meta name="description" content="Tvoja reklama i prodavnica imaju preglede, ali ne i prodaju? Gradimo ceo prodajni sistem: proizvod, ponuda, prodavnica, kreative, oglasi i email.">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website"><meta property="og:locale" content="sr_RS"><meta property="og:site_name" content="ecommedia">
+<meta property="og:url" content="https://slavkosipka.github.io/ecommedia1/">
+<meta property="og:title" content="Tvoja reklama i prodavnica imaju preglede, ali ne i prodaju?">
+<meta property="og:description" content="Gradimo ceo prodajni sistem zajedno sa tobom.">
+<meta property="og:image" content="https://slavkosipka.github.io/ecommedia1/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B0A5C'/%3E%3Cpath fill='%23fff' transform='translate(11 13.5) scale(.42)' d='M97.98 29.98L27.67 63.85A35.87 33.95 -33.22 0 0 75.56 59.49A7.26 7.26 0 0 1 80.1 57.32L100 55.46C90.5 76.3 70.56 87.66 50.02 88.03C27.23 88.44 9.87 75.21 3.28 60.98L74.41 25.06A33.38 30.34 -2.55 0 0 18.28 42.44L0.34 52C-2.16 34.97 9.01 10.99 34.34 2.71C58.93 -5.32 86.81 4.71 97.98 29.98Z'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@400..800&display=swap" rel="stylesheet">
+<script>(function(h,b){h.className='js';try{b=/[?&]boje=(stare|nove)/.exec(location.search);b=b?b[1]:localStorage.getItem('boje')}catch(e){}if(b==='stare')h.setAttribute('data-boje','stare')})(document.documentElement)</script>
+<style>
+:root{--ink:#1F0B3D;--mut:#5D556B;--v:#45149C;--vd:#370E80;--mid:#A48BDD;--lil:#FFC93C;--tint:#FFF1C9;--soft:#F6F5F8;--soft2:#EAE7F0;--line:#E7E4EC;--red:#F0442E;--vis:#A48BDD;--hot:#FF7A3D;--el:#A48BDD;--eld:#8166C6;--eli:#D5C8F3;--sun:#FFC93C;--sea:#1F0B3D;--sea2:#4A1CA3;--act:#FFC93C;--sh:var(--v);--shm:#fff;--cold:#C9B9EE;--warm:#FFC93C;
+  --f:"Mona Sans",-apple-system,"Helvetica Neue",Arial,sans-serif;--g:20px;--e:cubic-bezier(.2,.8,.2,1)}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px;scroll-padding-bottom:90px;background:#fff;overflow-x:clip}
+body{margin:0;background:#fff;color:var(--ink);font:450 17px/1.5 var(--f);-webkit-font-smoothing:antialiased;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+h1,h2,h3,p,ol,ul,dl,dd{margin:0}ol,ul{padding:0;list-style:none}em,i{font-style:normal}a{color:inherit;-webkit-tap-highlight-color:transparent}button{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--v);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1120px;margin-inline:auto;padding-inline:var(--g)}
+.skip{position:absolute;left:16px;top:-80px;z-index:30;padding:12px 16px;background:var(--ink);color:#fff;border-radius:10px}.skip:focus{top:8px}
+main{overflow-x:clip}
+main > section{padding-top:104px}
+h1,h2{font-weight:750;letter-spacing:-.035em;line-height:1.04;text-wrap:balance}
+h1{font-size:clamp(35px,11vw,76px)}
+h1 span{display:block}
+h2{font-size:clamp(34px,9.4vw,56px)}
+/* potpis: crta ispod reči. Lila raste, crvena stoji ravno kao prodaja na grafikonu */
+.v{background:linear-gradient(var(--lil),var(--lil)) 0 92%/100% .3em no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.lead{margin-top:16px;color:var(--mut);font-size:19px;line-height:1.45;text-wrap:balance}
+
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 26px;border-radius:16px;background:var(--v);color:#fff;font-weight:650;font-size:18px;line-height:1.1;text-decoration:none;transition:transform .15s,background-color .15s}
+.btn svg{width:20px;height:20px;transition:transform .2s var(--e)}
+.btn:active{transform:scale(.97)}
+@media (hover:hover){.btn:hover{background:var(--vd)}.btn:hover svg{transform:translateX(4px)}}
+.top__r{display:flex;align-items:center;gap:12px}
+.skin{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px 0 11px;border:1.5px solid var(--ink);border-radius:22px;background:#fff;color:var(--ink);font-weight:650;font-size:15px;white-space:nowrap;cursor:pointer}
+.skin i{width:18px;height:18px;border-radius:50%;background:linear-gradient(90deg,#2B0A5C 50%,#C8B2F8 0)}
+.top .btn--s{display:none}.btn--s{min-height:44px;padding:0 18px;border-radius:12px;font-size:16px}
+.btn--w,.btn--w:hover{background:var(--lil)!important;color:var(--ink)}
+
+/* vrh: logo i novčić „e“ koji se kotrlja dok čitaš */
+.top{position:sticky;top:0;z-index:20;background:#fff;padding-top:env(safe-area-inset-top,0px)}
+.top__in{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{display:flex;align-items:center;height:48px}.brand svg{width:146px;height:26px;fill:var(--ink)}
+.nav{display:none;gap:30px}.nav a{font-weight:600;font-size:16px;text-decoration:none;color:var(--ink);padding:10px 0}.nav a:hover{color:var(--ink)}
+.road{position:relative;height:2px;background:var(--soft2)}
+.road i{position:absolute;inset:0;background:var(--v);transform:scaleX(0);transform-origin:0 50%;will-change:transform}
+.coin{position:absolute;left:3px;top:-12px;display:none;width:26px;height:26px;border-radius:50%;background:var(--v);box-shadow:0 0 0 3px #fff;will-change:transform}
+.coin svg{position:absolute;left:5px;top:6px;width:16px;height:14px;fill:#fff}
+.js .coin{display:block}
+
+/* hero */
+main > .hero{position:relative;isolation:isolate;padding-top:44px;padding-bottom:48px}
+/* sunce i kesa: posete kruže, kesa je prazna dok se sistem ne uključi */
+.bag{position:absolute;z-index:-1;right:-26px;top:calc(50px + 34vw);width:clamp(136px,46vw,182px);pointer-events:none}
+.bag::before{content:"";position:absolute;z-index:-1;left:-6%;top:3%;width:124%;aspect-ratio:1;border-radius:50%;background:var(--sun)}
+.bag svg{display:block;width:80%;height:auto;margin-left:2%;overflow:visible}
+.bag svg *{transform-box:fill-box;transform-origin:50% 50%}
+.bx{opacity:0;transform:translateY(-120px);transition:transform .55s var(--w,0s) cubic-bezier(.3,1.3,.5,1),opacity .15s var(--w,0s)}.on .bx{opacity:1;transform:none}
+.bdg circle{fill:var(--red);transition:fill .3s}.on .bdg circle{fill:var(--ink)}.hero .lead{color:var(--ink);margin-top:24px;max-width:9.5em}.hero .v{display:inline;background-image:linear-gradient(var(--red),var(--red));background-size:100% .09em;background-position:0 97%}
+.hero .btn{margin-top:28px;width:100%}
+.demo{margin-top:36px;padding:22px 20px 16px;border-radius:28px;background:var(--soft)}
+.demo__k{display:flex;gap:20px;font-weight:600;font-size:16px}
+.demo__k span{display:flex;align-items:center;gap:8px}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--vis)}.dot--s{background:var(--red);transition:background-color .4s}.on .dot--s{background:var(--v)}
+.demo__g{display:block;width:100%;height:auto;margin-top:12px;overflow:visible}
+.demo__g [pathLength]{stroke-dasharray:1 1.1}
+.g-0{transition:opacity .3s}.on .g-0{opacity:.0}
+.g-1{stroke-dashoffset:1.05;opacity:0;transition:stroke-dashoffset 1.1s var(--e),opacity .1s}.on .g-1{stroke-dashoffset:0;opacity:1}
+.g-p{opacity:0;transform:scale(.2);transform-origin:312px 46px;transition:transform .35s var(--e),opacity .2s}.on .g-p{opacity:1;transform:none;transition-delay:.8s}
+.sw{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:56px;margin-top:14px;padding:0 14px 0 18px;border:0;border-radius:16px;background:#fff;font-weight:650;font-size:17px;cursor:pointer}
+.sw i{position:relative;width:54px;height:32px;border-radius:16px;background:#A39CB0;transition:background-color .25s}
+.sw i::after{content:"";position:absolute;left:3px;top:3px;width:26px;height:26px;border-radius:50%;background:#fff;transition:transform .3s var(--e)}
+.sw[aria-checked=true] i{background:var(--v)}.sw[aria-checked=true] i::after{transform:translateX(22px)}
+
+/* brojke */
+main > .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-top:48px}
+.stats b{display:block;font-weight:750;font-size:clamp(34px,10vw,60px);letter-spacing:-.04em;line-height:1}
+.stats span{display:block;margin-top:8px;color:var(--mut);font-size:15px;line-height:1.3}
+
+/* tekst koji se pali dok skroluješ */
+.lit{font-size:clamp(33px,9.2vw,64px);line-height:1.12;text-wrap:wrap}
+.lit em{background:linear-gradient(var(--lil),var(--lil)) 0 92%/100% .3em no-repeat}
+.lit .w{opacity:.16;transition:opacity .25s}.lit .w.y{opacity:1}
+
+/* računica */
+.calc{display:grid;gap:28px}
+.calc__l{display:flex;align-items:baseline;justify-content:space-between;margin-top:32px;font-weight:600}
+.calc__l output{font-weight:750;font-size:32px;letter-spacing:-.03em}
+.rng{-webkit-appearance:none;appearance:none;display:block;width:100%;height:56px;margin:0;background:none;cursor:pointer;touch-action:pan-y}
+.rng:focus{outline:none}
+.rng::-webkit-slider-runnable-track{height:12px;border-radius:6px;background:linear-gradient(to right,var(--v) calc(20px + (100% - 40px)*var(--v2,.15)),var(--soft2) 0)}
+.rng::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;margin-top:-16px;border-radius:50%;border:4px solid #fff;background:var(--v) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 88.04'%3E%3Cpath fill='%23fff' d='M97.98 29.98L27.67 63.85A35.87 33.95 -33.22 0 0 75.56 59.49A7.26 7.26 0 0 1 80.1 57.32L100 55.46C90.5 76.3 70.56 87.66 50.02 88.03C27.23 88.44 9.87 75.21 3.28 60.98L74.41 25.06A33.38 30.34 -2.55 0 0 18.28 42.44L0.34 52C-2.16 34.97 9.01 10.99 34.34 2.71C58.93 -5.32 86.81 4.71 97.98 29.98Z'/%3E%3C/svg%3E") center/20px auto no-repeat;box-shadow:0 2px 10px rgba(31,11,61,.3)}
+.rng::-moz-range-track{height:12px;border-radius:6px;background:var(--soft2)}.rng::-moz-range-progress{height:12px;border-radius:6px;background:var(--v)}
+.rng::-moz-range-thumb{width:36px;height:36px;border-radius:50%;border:4px solid #fff;background:var(--v) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 88.04'%3E%3Cpath fill='%23fff' d='M97.98 29.98L27.67 63.85A35.87 33.95 -33.22 0 0 75.56 59.49A7.26 7.26 0 0 1 80.1 57.32L100 55.46C90.5 76.3 70.56 87.66 50.02 88.03C27.23 88.44 9.87 75.21 3.28 60.98L74.41 25.06A33.38 30.34 -2.55 0 0 18.28 42.44L0.34 52C-2.16 34.97 9.01 10.99 34.34 2.71C58.93 -5.32 86.81 4.71 97.98 29.98Z'/%3E%3C/svg%3E") center/20px auto no-repeat;box-shadow:0 2px 10px rgba(31,11,61,.3)}
+.rng:focus-visible::-webkit-slider-thumb{outline:3px solid var(--ink)}.rng:focus-visible::-moz-range-thumb{outline:3px solid var(--ink)}
+.res{padding:26px 22px 22px;border-radius:28px;background:#FFEDEA;transition:background-color .3s}
+.res[data-state=plus]{background:var(--lil)}.res[data-state=plus] :is(.res__s,.key){color:var(--ink)}.res[data-state=nula]{background:var(--soft)}
+.res output > span{display:block}
+.res__w{font-weight:650;font-size:20px}
+.res__n{font-weight:750;font-size:clamp(64px,20vw,104px);letter-spacing:-.055em;line-height:1;color:#D32F1B;font-variant-numeric:tabular-nums;white-space:nowrap}
+.res[data-state=plus] .res__n{color:var(--v)}.res[data-state=nula] .res__n{color:var(--ink)}
+.res__s{margin-top:4px;color:var(--mut)}
+.bar{position:relative;height:20px;margin-top:22px;border-radius:10px;overflow:hidden;background:#fff}
+.bar i{position:absolute;top:0;bottom:0}
+.b1{left:0;width:calc((100 - var(--m,25))*1%);background:var(--ink)}
+.b2{right:0;width:33.333%;background:var(--mid)}
+.b3{left:66.667%;width:max(0%,calc((33.333 - var(--m,25))*1%));background:var(--red)}
+.res[data-state=plus] .b3{left:calc((100 - var(--m,25))*1%);width:calc((var(--m,25) - 33.333)*1%);background:#fff}
+.key{display:flex;gap:16px;margin-top:12px;font-size:14px;color:var(--mut)}.key span{display:flex;align-items:center;gap:6px}.key b{font-weight:inherit}
+.key i{width:10px;height:10px;border-radius:50%}.k1{background:var(--ink)}.k2{background:var(--mid)}.k3{background:var(--red)}.res[data-state=plus] .k3{background:#fff}
+
+/* sistem: 8 pločica sa malim animacijama */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+.tile{position:relative;display:flex;flex-direction:column;border-radius:24px;background:var(--soft);overflow:hidden;transition:background-color .2s,transform .15s}
+.tile:active{transform:scale(.97)}@media (hover:hover){.tile:hover{background:var(--soft2)}}
+.tile > svg{display:block;width:100%;height:auto}
+.tile h3{padding:0 16px 18px;font-weight:650;font-size:17px;line-height:1.2;letter-spacing:-.01em}
+.tile button{display:block;width:100%;padding:0;border:0;background:none;text-align:left;font-weight:inherit;letter-spacing:inherit;line-height:inherit;cursor:pointer}
+.tile button::after{content:"";position:absolute;inset:0;border-radius:24px}
+.tile button:focus-visible{outline:none}.tile button:focus-visible::after{outline:3px solid var(--v);outline-offset:-3px}
+.more{display:none}
+
+/* publika: temperatura raste od hladne ka vrućoj */
+.heat{margin-top:32px}
+.ht{position:relative;padding-left:34px}.ht--c{--c:var(--cold)}.ht--w{--c:var(--warm)}.ht--h{--c:var(--hot)}
+.ht::before,.ht::after{content:"";position:absolute;left:4px;top:0;bottom:0;width:10px;background:var(--soft2)}
+.ht::after{background:var(--c);transform:scaleY(0);transform-origin:50% 0;transition:transform .3s var(--t,0s) linear}.ht.f::after{transform:none}
+.ht:first-child::before,.ht:first-child::after{border-radius:5px 5px 0 0}.ht:last-child::before,.ht:last-child::after{border-radius:0 0 5px 5px}
+.ht__p{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;padding-block:20px 6px}.ht__p:first-child{padding-top:0}
+.ht__p h3{display:flex;align-items:center;gap:8px;min-height:38px;padding:0 15px 0 11px;border-radius:19px;background:var(--c);font-weight:700;font-size:17px;letter-spacing:-.01em}.ht__p h3 svg{width:14px;height:22px}
+.ht__p > span{color:var(--mut);font-size:15px}
+.ht__l{border-bottom:1px solid var(--line)}.ht__l:last-child{border:0}
+.ht summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;padding-block:12px;list-style:none;cursor:pointer;color:var(--mut);font-size:16px;line-height:1.35;-webkit-tap-highlight-color:transparent}.ht summary::-webkit-details-marker{display:none}
+.ht summary b{display:block;color:var(--ink);font-weight:700;font-size:20px;letter-spacing:-.02em}
+.ht summary svg{flex:none;width:20px;height:20px;color:var(--v);transition:transform .25s var(--e)}.ht details[open] summary svg{transform:rotate(45deg)}
+.ht__b{padding-bottom:24px}.ht__b h4{margin:0 0 6px;font-weight:600;font-size:15px;color:var(--mut)}.ht__b > p{font-size:17px}
+.ht__b .ht__q{margin-bottom:18px;padding:16px 18px;border-radius:20px 20px 20px 6px;background:var(--soft);font-weight:650;font-size:20px;line-height:1.3;letter-spacing:-.015em}
+.aud__e{margin-top:28px;font-weight:700;font-size:21px;line-height:1.3;letter-spacing:-.02em;text-wrap:balance}
+
+/* druge agencije / mi */
+.vs{margin-top:32px;border-radius:28px;background:var(--soft);overflow:hidden}
+
+/* likovi: slonče objašnjava, ajkula juri pare */
+.bag,.cta{--sh:#fff;--shm:var(--v)}.hero:not(.on) .bag .m-no{display:inline}.hero:not(.on) .bag .m-ok{display:none}
+.ele{display:block;flex:none;overflow:visible}.m-no{display:none}
+.say1{display:flex;align-items:flex-end;gap:14px;padding:0 6px 0 14px}.peek{flex:none;height:92px;overflow:hidden;padding:0 4px}.peek .ele{width:112px;height:115px}
+.say1 p{position:relative;margin-bottom:26px;padding:12px 16px;border-radius:18px 18px 18px 5px;background:var(--soft2);font-weight:650;font-size:17px;line-height:1.25}
+.say1[data-state=minus] :is(.m-no),.say1[data-state=nula] .m-no{display:inline}.say1:not([data-state=plus]) .m-ok{display:none}
+.itw{display:flex;align-items:flex-end;gap:10px;justify-self:start;margin-top:6px}.itw .ele{width:76px;height:78px}.itw .it{margin:0 0 14px!important}
+.sheet__s{display:flex;align-items:flex-start;gap:12px;margin-top:18px}.sheet__s .ele{width:78px;height:80px}.sheet__s #sheet-b{min-width:0}.sheet__s #sheet-b > p{margin:0;padding:14px 16px;border-radius:5px 20px 20px 20px;background:var(--soft);color:var(--ink);font-weight:550}
+.el *,.shk *{transform-box:view-box}
+
+.tap{margin-top:14px;font-weight:650}#slon .vs{margin-top:22px}
+/* ajkula i slon: scena iznad, redovi tabele su njen scenario */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.duo,.vs__h,.duo__r button{display:grid;grid-template-columns:1fr 1.08fr}
+.duo{position:relative;height:272px;overflow:hidden;background:linear-gradient(90deg,var(--sea) 49.5%,var(--lil) 0);-webkit-user-select:none;user-select:none}
+.duo__s,.duo__e{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-width:0}.duo__s{overflow:hidden}.duo__e{z-index:1;background:var(--lil)}
+.obala{position:absolute;left:-13px;top:0;width:14px;height:100%}
+.duo__b{position:relative;z-index:2;align-self:center;max-width:calc(100% - 20px);padding:11px 14px;border-radius:18px;background:#fff;color:var(--ink);font-weight:700;font-size:16.5px;line-height:1.22;letter-spacing:-.01em}
+.duo__b::after{content:"";position:absolute;bottom:-9px;left:58%;width:18px;height:18px;background:inherit;clip-path:polygon(0 0,100% 40%,45% 100%)}
+.duo__e .duo__b::after{left:36%}
+.duo__z{position:relative;z-index:1;display:flex;align-items:flex-end;justify-content:center;height:176px;flex:none}
+.shk{width:168px;height:140px;flex:none;overflow:visible}.duo .ele{width:158px;height:163px}#slonce{cursor:pointer}
+.duo :is(.p1,.p2,.p3,.p4,.tu,.ts,.mlaz,.konf,.pupe,.pljus){display:none}
+.duo[data-k="1"] :is(.p1,.tu,.pupe,.pljus),.duo[data-k="2"] .p2,.duo[data-k="3"] .p3,.duo[data-k="4"] :is(.p4,.konf,.pupe),.duo[data-k="5"] :is(.ts,.mlaz,.pljus){display:inline}
+.duo[data-k="1"] :is(.td,.pup),.duo[data-k="4"] .pup,.duo[data-k="5"] .td{display:none}
+.duo[data-k="0"] .duo__b,[data-w=a] .duo__e .duo__b{visibility:hidden}
+.dive{transition:transform .4s cubic-bezier(.3,1.35,.5,1)}.duo:is([data-k="0"],[data-k="5"]) .dive{transform:translateY(97px)}
+.vs__h{font-weight:750;font-size:24px;line-height:1.15;letter-spacing:-.03em}.vs__h span{padding:18px 8px 10px 20px}.vs__h span + span{padding-left:16px;background:var(--tint)}
+.vs__h small{display:block;margin-top:3px;font-weight:500;font-size:15px;letter-spacing:0;color:var(--mut)}.vs__h span + span small{color:var(--ink)}
+.duo__r button{width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer}
+.duo__r button span{padding:14px 10px 14px 20px;font-size:17px;line-height:1.25;color:var(--mut);transition:background-color .15s,color .15s}
+.duo__r button span + span{padding-left:16px;background:var(--tint);color:var(--ink);font-weight:650}
+.vs:not([data-w=s]) button[aria-pressed=true] span:first-child{background:var(--v);color:#fff}.vs:not([data-w=a]) button[aria-pressed=true] span + span{background:var(--act)}
+.duo__r li + li{border-top:1px solid var(--line)}.duo__r button:focus-visible{outline-offset:-3px}
+.biram{width:100%;margin-top:16px}
+
+/* koraci */
+.steps{margin-top:36px;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 0 28px 62px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-4px;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--soft2);color:var(--v);font-weight:700;font-size:18px}
+.steps li::after{content:"";position:absolute;left:20px;top:44px;bottom:10px;width:2px;background:var(--lil);transform-origin:50% 0}
+.steps li:last-child{padding-bottom:0}.steps li:last-child::after{display:none}.steps li:last-child::before{background:var(--v);color:#fff}
+.steps b{display:block;font-weight:700;font-size:21px;line-height:1.25;letter-spacing:-.02em}
+.steps span{color:var(--mut)}
+
+/* za koga */
+.fit{display:grid;gap:12px;margin-top:32px}
+.fit > div{padding:24px 22px;border-radius:28px}.fit__y{background:var(--tint)}.fit__n{background:var(--soft)}
+.fit h3{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;letter-spacing:-.02em}
+.fit h3 svg{width:28px;height:28px;padding:6px;border-radius:50%;background:var(--v);color:#fff}.fit__n h3 svg{background:#D5D0DE;color:var(--ink)}
+.fit ul{margin-top:12px}.fit li{padding-block:5px;color:var(--mut)}.fit__y li{color:var(--ink)}
+
+/* pitanja */
+.faq{margin-top:24px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;padding-block:12px;list-style:none;cursor:pointer;font-weight:600;font-size:18px;line-height:1.3;-webkit-tap-highlight-color:transparent}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{flex:none;width:20px;height:20px;color:var(--v);transition:transform .25s var(--e)}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq p{padding:0 36px 22px 0;color:var(--mut)}
+
+/* poziv */
+.cta{display:grid;gap:32px;padding:36px 24px 28px;border-radius:32px;background:var(--v);color:#fff}
+.cta p{margin-top:14px;font-size:18px;line-height:1.45;color:#F1EAFF}
+.cta .btn{width:100%;margin-top:26px}.cta .hint{font-size:15px}.cta .hint a{display:inline-block;margin-block:-12px;padding-block:12px;color:#fff;font-weight:650}
+.cta :focus-visible{outline-color:#fff}
+.chat{display:grid;gap:8px;justify-items:end}
+.cta .chat p{margin:0;padding:12px 17px;border-radius:20px 20px 6px 20px;background:rgba(255,255,255,.18);color:#fff;font-weight:600;font-size:16px;line-height:1.3}
+.cta .chat .it{position:relative;justify-self:start;margin-top:6px;border-radius:20px 20px 20px 6px;background:#fff;color:var(--ink)}
+.ty{position:absolute;left:18px;top:19px;display:flex;gap:5px;opacity:0}.ty i{width:7px;height:7px;border-radius:50%;background:var(--mid)}
+
+.foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:44px 8px;color:var(--mut);font-size:15px}
+.foot svg{width:104px;height:18px;fill:var(--ink)}.foot a{padding-block:12px}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:15;padding:10px var(--g) calc(10px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid var(--line);transition:transform .3s var(--e),visibility 0s}
+.dock .btn{width:100%;min-height:54px}
+.js .dock:not(.on){transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility 0s .2s}
+
+/* maskota: iza donjeg dugmeta i ispod zaglavlja, a preko sadržaja */
+.mas{position:fixed;z-index:14;pointer-events:none;visibility:hidden;transition:visibility 0s .5s}.mas.on{visibility:visible;transition:none}
+.mas__i{display:flex;align-items:flex-end;gap:10px;will-change:transform;transform:var(--h);transition:transform .45s cubic-bezier(.5,0,.8,.4)}.mas.on .mas__i{transform:none;transition:transform .45s cubic-bezier(.25,1.45,.45,1)}
+.mas .ele{width:132px;height:136px;cursor:pointer;-webkit-tap-highlight-color:transparent}.mas.on .ele{pointer-events:auto}
+.mas p{max-width:176px;margin-bottom:62px;padding:12px 15px;border-radius:18px;background:var(--ink);color:#fff;font-weight:650;font-size:17px;line-height:1.25;box-shadow:0 8px 24px rgba(31,11,61,.22)}
+.mas--d{--h:translateY(210px);visibility:visible;right:10px;bottom:-14px}.dock.on ~ .mas--d{bottom:calc(58px + env(safe-area-inset-bottom,0px))}
+.mas--d .mas__i,.mas--r .mas__i{flex-direction:row-reverse}.mas--d p{border-bottom-right-radius:5px}
+#rad{position:relative}.mas--r{--h:translateX(340px);position:absolute;z-index:1;top:20px;right:calc(50% - 50vw - 44px)}.mas--r .mas__i{align-items:flex-start;gap:6px}.mas--r .ele{transform:rotate(-54deg)}.mas--r p{margin:0;border-top-right-radius:5px}
+.bag .el{transition:transform .35s var(--e),opacity .2s}.van .bag .el{opacity:0;transform:translateY(46px) scale(.7)}
+.mas__k{display:none}
+
+/* list sa detaljima */
+.sheet{width:100%;max-width:560px;max-height:86vh;margin:auto auto 0;padding:0;border:0;border-radius:28px 28px 0 0;background:#fff;color:var(--ink);overflow:auto;overscroll-behavior:contain}
+.sheet::backdrop{background:rgba(31,11,61,.45)}
+.sheet__in{padding:28px 24px calc(24px + env(safe-area-inset-bottom,0px))}
+.sheet h2{padding-right:52px;font-size:30px;outline:none}
+.sheet__x{position:absolute;right:16px;top:20px;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:var(--soft);cursor:pointer}.sheet__x svg{width:16px;height:16px}
+.sheet p{margin-top:12px;color:var(--mut)}
+.sheet ul{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.sheet li{padding:9px 14px;border-radius:12px;background:var(--soft);font-weight:550;font-size:16px;line-height:1.3}
+.sheet .btn{width:100%;margin-top:26px}
+
+/* prethodna verzija boja: dugme u zaglavlju ili ?boje=stare */
+[data-boje=stare]{--ink:#2B0A5C;--mut:#5F5177;--v:#2B0A5C;--vd:#43188A;--mid:#9474E0;--lil:#C8B2F8;--tint:#C8B2F8;--soft:#F6F3FD;--soft2:#ECE5FC;--line:#E6DFF5;--vis:#C8B2F8;--cold:#C8B2F8;--warm:#F7A78F;--hot:#FA6A50;--el:#9474E0;--eld:#7353C4;--eli:#C8B2F8;--sun:#DFD2FD;--sea:#2B0A5C;--sea2:#5A2BA6;--act:#B69AF3}
+[data-boje=stare] .top{background:var(--lil)}[data-boje=stare] .road{background:#AE93EC}[data-boje=stare] .coin{box-shadow:0 0 0 3px var(--lil)}
+[data-boje=stare] .hero::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;margin-left:-50vw;background:var(--lil)}
+[data-boje=stare] .demo{background:#fff}[data-boje=stare] .sw{background:var(--soft2)}[data-boje=stare] .sw i{background:#A796CC}[data-boje=stare] .sw[aria-checked=true] i{background:var(--v)}
+[data-boje=stare] .skin i{background:linear-gradient(90deg,#45149C 50%,#FFC93C 0)}
+
+@media (min-width:760px) and (max-width:980px){.nav{display:none!important}}
+@media (min-width:760px){
+  main > section{padding-top:150px}
+  .lead{font-size:21px}
+  .nav{display:flex}.top .btn--s{display:inline-flex}.top__in{height:76px}
+  .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}main > .hero{padding-block:72px 88px}
+  h1{font-size:clamp(42px,5vw,64px)}.br{display:none}.hero .lead{max-width:none}.aud{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;align-items:start}.aud__t{position:sticky;top:130px}.heat{margin-top:0}.hero .btn,.cta .btn{width:auto}.demo{margin:0;padding:30px 30px 24px}.bag{right:-20px;top:-2px;width:250px}.c3{translate:-20px -84px}.demo{margin-top:76px}main > .hero{padding-top:150px}[data-boje=stare] main > .hero{padding-top:72px}[data-boje=stare] .demo{margin-top:0}
+  main > .stats{padding-top:88px;gap:32px}.stats span{font-size:18px}
+  .lit{max-width:960px}
+  .calc{grid-template-columns:1fr 1fr;gap:64px;align-items:center}.res{padding:36px}
+  .grid{grid-template-columns:repeat(4,1fr);gap:16px}.tile h3{font-size:19px;padding:0 22px 24px}
+  .bag{width:205px}.duo{height:470px}.duo__z{height:300px}.duo__s .duo__z{justify-content:flex-end}.duo__e .duo__z{justify-content:flex-start;padding-left:36px}.shk{width:340px;height:283px}.duo .ele{width:280px;height:288px}.duo__b{font-size:22px;padding:14px 20px;max-width:300px}.duo__s .duo__b{align-self:flex-end;margin-right:30px}.duo__e .duo__b{align-self:flex-start;margin-left:50px}.vs__h{font-size:32px}.vs__h span{padding-left:32px}.duo__r button span{padding:18px 32px;font-size:20px}.biram{width:auto}
+  .mas .ele{width:180px;height:186px}.mas p{max-width:230px;margin-bottom:88px;font-size:19px}.mas--d{right:4vw}.mas--r p{margin:0}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 24px}.steps li{padding:62px 0 0}.steps li::after{left:54px;right:-10px;top:16px;bottom:auto;width:auto;height:2px;transform-origin:0 50%}.steps li:nth-child(4)::after{display:none}
+  .fit{grid-template-columns:1fr 1fr}.fit > div{padding:34px}
+  .faq{max-width:760px}
+  .cta{grid-template-columns:1.2fr 1fr;align-items:center;padding:64px}
+  body{padding-bottom:24px}.dock{display:none}
+  .sheet{margin:auto;border-radius:28px}
+}
+@media (max-width:350px){.mas p{max-width:146px;font-size:16px}.mas--r p{max-width:164px}.mas .ele{width:116px;height:120px}.btn{font-size:17px;padding-inline:16px}.duo__r button span{font-size:15.5px;padding-inline:14px 8px}.vs__h span{padding-left:14px}.duo__b{font-size:15px;padding:10px 12px}}
+
+/* ---------- pokret: samo transform i opacity ---------- */
+@keyframes up{from{opacity:0;transform:translateY(28px)}}
+@keyframes pop{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.08)}100%{transform:none}}
+@keyframes gx{from{transform:scaleX(0)}}@keyframes gy{from{transform:scaleY(0)}}
+@keyframes draw{from{stroke-dashoffset:1.05}to{stroke-dashoffset:0}}
+@keyframes fo{to{opacity:0}}@keyframes fi{from{opacity:0}}
+.r{opacity:0}.r.in{opacity:1;animation:up .65s var(--d,0s) var(--e) both}
+.tile.r.in,.chat p.r.in{animation:pop .5s var(--d,0s) var(--e) both}
+.js .hero h1 span,.js .hero .lead,.js .hero .btn,.js .demo{animation:up .7s var(--e) both}
+.js .hero h1 span + span{animation-delay:.12s}.js .hero .lead{animation-delay:.22s}.js .hero .btn{animation:up .7s .3s var(--e) backwards}.js .demo{animation-delay:.4s}
+.js .g-v{animation:draw 1.4s .7s var(--e) both}.js .g-0{animation:draw 1.4s 1s var(--e) both}
+.steps li.in::before{animation:pop .5s var(--d,0s) both}.js .steps li.in::after{animation:gy .5s .3s both}
+.it.in .ty{animation:fi .2s var(--d,0s) both,fo .2s calc(var(--d,0s) + 1.5s) forwards;opacity:1}.it.in .tx{animation:fi .3s calc(var(--d,0s) + 1.6s) both}
+.it.in .ty i{animation:nod .7s infinite alternate}.it.in .ty i:nth-child(2){animation-delay:.15s}.it.in .ty i:nth-child(3){animation-delay:.3s}
+.js .bag{animation:pop .7s .25s var(--e) both}.js .cu{animation:cu 4.5s var(--w,0s) ease-in-out infinite alternate}@keyframes cu{to{transform:translate(var(--x),var(--y))}}
+/* likovi se pomeraju samo dok su na ekranu */
+.ear--l{transform-origin:60px 74px}.ear--r{transform-origin:140px 74px}.eye{transform-origin:100px 82px}.trk{transform-origin:100px 100px;transition:transform .5s var(--e)}.el__h{transform-origin:100px 140px}
+.say1[data-state=plus] .trk{transform:rotate(-78deg)}
+.live .ear--l,.sheet .ear--l{animation:earl 3.6s ease-in-out infinite}.live .ear--r,.sheet .ear--r{animation:earr 3.6s ease-in-out infinite}
+.live .eye,.sheet .eye{animation:blk 4.4s infinite}.live .el__h,.sheet .el__h{animation:nodh 5s ease-in-out infinite alternate}
+@keyframes earl{0%,60%,100%{transform:none}70%,86%{transform:scaleX(.82) rotate(5deg)}78%{transform:none}}@keyframes earr{0%,60%,100%{transform:none}70%,86%{transform:scaleX(.82) rotate(-5deg)}78%{transform:none}}
+@keyframes blk{0%,94%,100%{transform:none}97%{transform:scaleY(.1)}}@keyframes nodh{from{transform:rotate(-2deg)}to{transform:rotate(2.5deg)}}
+.mas.on p{animation:pop .3s .2s var(--e) both}.mas .trk{transition-duration:.3s}
+.mas .ts,.mas.tu .td{display:none}.mas.tu .ts{display:inline}.mas.tu .el{animation:skok .5s var(--e)}@keyframes skok{35%{transform:translateY(-22px)}65%{transform:none}80%{transform:translateY(-7px)}}
+.mas.tu .mas__k{display:inline}.mas.tu .mas__k circle{animation:pljus .6s .15s ease-out 2 both}
+/* scena */
+.jaw{transform-origin:84px 84px}.bite{transform-origin:60px 90px}
+.live .wav{animation:wav 2.4s linear infinite}.live .wav--b{animation:wavb 3.6s linear infinite}@keyframes wav{to{transform:translateX(80px)}}@keyframes wavb{to{transform:translateX(-64px)}}
+.go .duo__s .duo__b{animation:pop .3s .05s var(--e) both}[data-w=s] .go .duo__e .duo__b{animation:pop .3s var(--e) both}
+.go:not([data-k="0"]):not([data-k="5"]) .jaw{animation:talk .24s .05s 4}.go:not([data-k="0"]):not([data-k="5"]) .bite{animation:bite .5s var(--e)}
+@keyframes talk{50%{transform:rotate(13deg)}}@keyframes bite{0%{transform:translateX(-22px)}40%{transform:translateX(10px) rotate(-5deg)}}
+.go .duo__s :is(.p1,.p3,.p4){transform-origin:120px 80px;animation:pop .35s .05s var(--e) both}.go .duo__e :is(.p2,.p3,.p4){transform-origin:114px 158px;animation:pop .35s .95s var(--e) both}
+.go .duo__e .tu{transform-origin:100px 100px;animation:raise .45s .8s var(--e) both}@keyframes raise{from{transform:rotate(38deg)}}
+.look{animation:look 2.4s 1s ease-in-out infinite alternate}@keyframes look{0%,20%{transform:translate(-5px,2px)}60%,100%{transform:translate(5px,-2px)}}
+.go .q1,.go .q2,.go .q3{animation:pop .3s .1s var(--e) both;transform-origin:126px 20px}.go .q2{animation-delay:.22s}.go .q3{animation-delay:.34s}
+.go .g1,.go .g2,.go .g3{transform-origin:140px 177px;animation:gy .35s 1.15s var(--e) both}.go .g2{animation-delay:1.3s}.go .g3{animation-delay:1.45s}
+.go .bill{animation:bill .4s 1.25s var(--e) both}@keyframes bill{from{transform:translateY(34px)}}
+.go .konf rect{animation:konf 1.8s var(--w) linear 2 both}@keyframes konf{from{opacity:1}85%{opacity:1}to{transform:translateY(190px);opacity:0}}
+.go .pljus circle{animation:pljus .7s ease-out both}@keyframes pljus{from{opacity:1;transform:none}to{opacity:0;transform:translate(var(--x),var(--y))}}
+.go[data-k="5"] .pljus circle{animation-delay:.7s}.go[data-k="5"] .dive{animation:mokra 1.15s var(--e) both}@keyframes mokra{0%,34%{transform:none}42%{transform:translateX(-10px)}50%{transform:translateX(6px)}58%,70%{transform:translateX(-12px)}100%{transform:translateY(97px)}}
+.mlaz path{stroke-dasharray:1 2;stroke-dashoffset:1.1}.go .mlaz path{animation:mlaz .95s .05s ease-in-out both}@keyframes mlaz{0%{stroke-dashoffset:1.1}35%,68%{stroke-dashoffset:0}100%{stroke-dashoffset:-1.1}}
+.kapi circle{opacity:0}.go .kapi circle{animation:pljus .35s .35s ease-out 2}
+.brw{transform-origin:114px 42px;transition:transform .2s .45s}.pup{transform-origin:119px 52px;transition:transform .2s .45s}.duo[data-k="5"] .brw{transform:translateY(-9px) rotate(-34deg)}.duo[data-k="5"] .pup{transform:scale(.55)}
+.go[data-k="5"] .duo__s .duo__b{animation-delay:.85s}
+.js .say1.in .peek .ele{animation:peek .7s .25s var(--e) both}@keyframes peek{from{transform:translateY(100%)}}
+.js .ht details[open] .ht__b{animation:up .4s var(--e)}
+@keyframes nod{to{transform:translateY(-4px)}}
+.sheet[open]{animation:sheet .35s var(--e)}@keyframes sheet{from{transform:translateY(60px);opacity:0}}
+@media (min-width:760px){.js .steps li.in::after{animation-name:gx}}
+/* male scene na pločicama: rade samo kad su na ekranu */
+.tile svg [class]{transform-box:fill-box;transform-origin:50% 50%}
+.live .a{animation:var(--n) var(--t,4s) var(--w,0s) var(--e) infinite}
+@keyframes win{0%,15%,90%,100%{transform:none}35%,75%{transform:translateY(-16px)}}
+@keyframes show{0%,25%{opacity:0;transform:scale(.3)}40%,85%{opacity:1;transform:none}100%{opacity:0;transform:scale(.3)}}
+@keyframes slot{0%,12%{opacity:0;transform:translateY(-20px)}28%,88%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes hop{0%,12%{transform:none}28%,42%{transform:translate(32px,-20px)}58%,88%{transform:translate(64px,-40px)}100%{transform:none}}
+@keyframes tap{0%,30%{transform:translate(14px,18px)}48%{transform:none}54%{transform:scale(.8)}62%,80%{transform:none}100%{transform:translate(14px,18px)}}
+@keyframes ok{0%,54%{opacity:0;transform:scale(.4)}66%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes reel{0%,20%{transform:none}35%,55%{transform:translateX(-46px)}70%,90%{transform:translateX(-92px)}100%{transform:none}}
+@keyframes rise{0%,8%{transform:scaleY(.15)}45%,88%{transform:none}100%{transform:scaleY(.15)}}
+@keyframes mail{0%,10%{transform:translateY(16px);opacity:0}28%,85%{transform:none;opacity:1}100%{transform:translateY(-14px);opacity:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.lit .w{opacity:1}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="lockup" viewBox="0 0 922 159.6"><path fill-rule="evenodd" d="M96.9 0.6L113.8 0.1L130.8 2.4L144.8 6.4L158.8 12.6L172.7 21.6L183.6 31.6L192 42.6L195.2 48.6L195.5 50.6L193.8 52L162.8 65.6L60.8 113.3L56.6 115.6L56.2 116.6L56.8 117.6L67.8 123L81.8 126.8L91.8 127.9L105.8 127.4L120.8 123.9L134.8 117.8L141.8 113.2L150.8 105.2L192.8 98.6L194.8 98.5L195.5 99.6L191.1 109.6L183.6 120.6L171.5 132.6L157.5 142.6L143.8 149.8L126.8 155.8L110.8 158.9L94.8 159.6L80.8 158.7L67.8 156.2L53.8 151.7L43.8 147L32.9 140.6L21.9 131.6L10.8 119L7.9 114.6L7.5 112.6L10.8 110.3L102.8 64.3L122.8 55.3L150.8 44.8L151.8 43.6L151.5 42.6L149.3 40.6L142.8 36.4L134.5 32.6L118.8 28.4L101.8 27.8L86.8 30.4L73.8 35.6L65.8 40.4L59.1 45.6L49.5 56.6L46.3 62.6L43.8 69.9L41.8 72.1L1.8 91.8L0.2 90.6L0 85.6L2.5 70.6L8.8 55.8L18.7 40.6L31.8 27.4L45.8 17.4L63.8 8.4L79.8 3.4ZM248.8 45.6L259.8 45L272.8 48.4L278.8 51.6L284.1 55.6L287.9 59.6L290.3 63.6L289.8 65.7L275.8 71.8L269.8 66.3L263.8 63.1L257.8 61.8L250.8 62.2L244.8 64.2L240.8 66.6L236.6 70.6L233.6 75.6L231.4 84.6L232.5 93.6L236.8 101.2L243.8 106.6L251.8 109.4L259.8 109.3L267.4 106.6L275.8 100.2L289.9 106.6L289.9 108.6L288.6 110.6L281.8 117.8L271.8 123.5L263.8 125.9L254.8 126.8L246.8 125.8L237.8 122.9L231.8 119.6L225.8 114.6L220.8 108.6L216.5 100.6L214.6 93.6L213.9 83.6L215.1 75.6L217.6 68.6L221 62.6L226.8 55.9L234.1 50.6L240.8 47.6ZM330.2 45.6L337.8 44.9L345.8 46L352.8 48.1L359.8 52L365.8 57L370.8 62.7L375 70.6L377.1 77.6L378.1 85.6L377.3 93.6L375 101.6L371 108.6L365.8 114.8L359.8 119.8L351.8 124L344.8 125.9L336.8 126.8L328.8 125.9L321.8 123.9L314.8 120.3L308.8 115.6L303.6 109.6L299.3 101.6L297.3 94.6L296.5 86.6L297.4 77.6L299.7 70.6L304.5 61.6L309.6 55.6L315.8 51L322.9 47.6ZM331.5 62.6L340.8 62.1L349.8 65.4L356.8 72L360.3 79.6L360.9 88.6L358.2 97.6L355.8 101.1L351.8 104.8L343.8 108.7L334.8 109.6L325.8 106.7L321.8 104L318.6 100.6L314.7 92.6L314.1 82.6L316.8 74L319.8 69.7L323.8 65.9ZM416.5 45.6L424.8 44.9L432.8 46.3L440.8 49.6L450.8 56.9L458.8 50.5L465.8 47.1L474.8 45L482.8 45.3L490.3 47.6L496.8 51.3L502.2 56.6L507.8 64.6L508.5 61.6L508.6 49.6L509.7 47.6L510.8 47.3L518.8 47.4L519.9 48.6L520.8 52.4L521.8 52.6L527.8 48.6L533.8 46.3L539.8 45L547.8 45.1L560.8 48.9L571.8 57L581.8 49.2L590.8 46L601.8 44.9L612.8 47.4L618.8 50.3L625.8 56.1L629.8 61.6L632.8 68.7L634.3 79.6L634.1 123.6L633.5 124.6L631.8 125.1L619.8 125.2L617.8 124.5L617.3 80.6L616.3 74.6L613.2 68.6L609.8 65.2L603.8 62.4L597.8 61.7L590.8 63L585.8 65.5L581.5 69.6L579 74.6L577.8 81.6L577.8 118.6L577 124.6L574.8 125.2L561.8 124.9L560.7 122.6L560.7 82.6L559.5 74.6L556.1 68.6L551.8 64.6L546.8 62.4L540.8 61.8L534.8 62.6L528.8 65.4L524.4 69.6L521.3 75.6L520.2 82.6L519.8 124.2L516.8 125.2L498.8 125.1L497.4 122.6L497.3 81.6L496.2 74.6L493.8 70L488.8 64.9L482.8 62.3L476.8 61.7L470.8 62.7L464.9 65.6L460.8 69.9L458 75.6L456.9 81.6L456.7 123.6L454.8 125.1L440.8 125L439.5 122.6L439.5 81.6L438.5 74.6L435.8 69.1L431.8 65L425.8 62.4L420.8 61.8L414.8 62.5L408.8 65.2L404.8 68.8L401.6 74.6L400.3 81.6L399.8 124.4L397.8 125.2L384.8 125.1L383.7 124.6L383.2 122.6L383.3 48.6L385.8 47.1L398.8 47.3L400.1 48.6L400.7 52.6L401.8 53L409.8 47.8ZM673.3 45.6L679.8 44.9L687.8 45.5L695.6 47.6L702.8 51.1L709.7 56.6L714 61.6L717.9 68.6L720.3 76.6L721 88.6L720.4 90.6L718.8 91.4L660.8 91.5L657.7 92.6L658.8 97.3L662.8 103.1L667.8 106.7L674.8 109.2L680.8 109.8L687.8 108.7L692.7 106.6L700.8 100.9L714.8 106.3L715 107.6L713.2 110.6L705.4 118.6L697.8 122.9L688.8 126L679.8 126.8L671.8 126L664 123.6L656.8 119.7L651.8 115.7L645.5 108.6L641.7 101.6L639.5 93.6L638.8 84.6L640 76.6L642.4 69.6L646.8 61.6L651.8 55.9L657.8 51.3L663.8 48.2ZM679 61.6L686.8 62.2L694.8 65.5L700.3 70.6L702.5 74.6L702.6 76.6L697.8 77.5L658.8 77L658.2 75.6L659.5 72.6L664.8 66.6L670.8 63.3ZM792.5 23.6L804.8 23.5L806.6 24.6L806.9 25.6L806.7 123.6L804.8 125.2L791.8 125.1L790.3 123.6L789.8 117.6L788.8 117.3L779.2 123.6L770.8 126.2L760.8 126.5L750.8 123.8L743 119.6L738.2 115.6L732.8 108.8L728.8 101L726.5 92.6L726.2 84.6L727.3 76.6L729.5 69.6L733.8 61.7L739.8 54.7L747.8 49.3L755.8 46.3L764.8 45L772.8 45.8L779.8 48.3L787.8 53.5L789.4 53.6L790 50.6L790.2 25.6L790.8 24.2ZM760.1 62.6L768.8 61.8L777.8 64.4L784.9 70.6L788 75.6L789.4 79.6L789.8 88.6L788.9 92.6L786.3 98.6L779.3 105.6L771.8 109L763.8 109.5L754.8 106.6L747.8 100.5L743.9 92.6L743.1 83.6L745.5 74.6L748.1 70.6L752.1 66.6L755.8 64.2ZM821 22.6L824.8 22L827.8 22.6L831 24.6L833.2 27.6L834 31.6L833.1 35.6L830.8 38.5L827.8 40.3L824.8 40.9L820.8 40.3L817.8 38.6L815.5 35.6L814.6 31.6L815.4 27.6L817.6 24.6ZM816.6 47.6L830.8 47.3L832.5 49.6L832.5 121.6L832.3 123.6L830.8 125.1L817.8 125.2L816 124.6L815.5 123.6L815.5 51.6L815.8 48.6ZM873.2 45.6L880.8 45L889.8 46.5L895.8 48.8L903.8 54.2L904.8 53.5L905.3 48.6L906.8 47.3L919.8 47.2L921.7 48.6L921.9 121.6L921.8 123.6L920.8 124.9L907.8 125.2L905.8 124.7L904.8 117.6L903.8 116.7L895.2 122.6L888.8 125.3L879.8 126.8L870.8 126L862.8 123.2L854.9 118.6L850.5 114.6L845.8 108.5L841.5 99.6L839.7 90.6L840.1 79.6L842.5 70.6L847.5 61.6L854.9 53.6L863.4 48.6ZM873.8 62.6L883.8 61.9L892.5 64.6L899.3 70.6L903.8 79.6L904.4 88.6L901.2 97.6L898.8 101.1L894.8 104.7L886.8 108.7L881.8 109.7L876.8 109.6L868.8 106.9L861.4 100.6L857.4 92.6L856.6 87.6L856.9 82.6L859.8 73.6L865.8 66.7Z"/></symbol>
+  <symbol id="mark" viewBox="0 0 100 88.04"><path d="M97.98 29.98L27.67 63.85A35.87 33.95 -33.22 0 0 75.56 59.49A7.26 7.26 0 0 1 80.1 57.32L100 55.46C90.5 76.3 70.56 87.66 50.02 88.03C27.23 88.44 9.87 75.21 3.28 60.98L74.41 25.06A33.38 30.34 -2.55 0 0 18.28 42.44L0.34 52C-2.16 34.97 9.01 10.99 34.34 2.71C58.93 -5.32 86.81 4.71 97.98 29.98Z"/></symbol>
+  <symbol id="right" viewBox="0 0 20 20"><path d="M3 10h13M11 4.500l5.500 5.500-5.500 5.500" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.400"/></symbol>
+  <symbol id="plus" viewBox="0 0 20 20"><path d="M10 3v14M3 10h14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.400"/></symbol>
+  <symbol id="ok" viewBox="0 0 16 16"><path d="M2.500 8.500l3.800 3.800 7.200-8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.600"/></symbol>
+  <symbol id="no" viewBox="0 0 16 16"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.400"/></symbol>
+</svg>
+<a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+
+<header class="top" id="vrh">
+  <div class="wrap top__in">
+    <a class="brand" href="#vrh" aria-label="ecommedia, na vrh strane"><svg viewBox="0 0 922 159.6" aria-hidden="true"><use href="#lockup"/></svg></a>
+    <nav class="nav" aria-label="Glavni meni"><a href="#racunica">Računica</a><a href="#sistem">Sistem</a><a href="#publika">Publika</a><a href="#rad">Kako radimo</a><a href="#pitanja">Pitanja</a></nav>
+    <div class="top__r"><button class="skin" id="skin" type="button"><i aria-hidden="true"></i><span>Stare boje</span></button><a class="btn btn--s" href="#kontakt" data-cta="vrh">Analiza</a></div>
+  </div>
+  <div class="road" aria-hidden="true"><i id="road"></i><span class="coin" id="coin"><svg viewBox="0 0 100 88.04"><use href="#mark"/></svg></span></div>
+</header>
+
+<main id="sadrzaj">
+
+<section class="hero wrap" id="hero" aria-labelledby="h-hero">
+  <div class="hero__t">
+    <h1 id="h-hero"><span>Tvoja reklama i prodavnica imaju preglede,</span> <span class="v">ali ne i <br class="br">prodaju?</span></h1>
+    <p class="lead">Gradimo ceo prodajni sistem zajedno sa tobom.</p>
+    <a class="btn" id="cta-hero" href="#kontakt" data-cta="hero">Zatraži analizu biznisa <svg aria-hidden="true"><use href="#right"/></svg></a>
+  </div>
+  <div class="bag" aria-hidden="true">
+    <svg viewBox="0 0 200 240" fill="none">
+      <g transform="translate(22 8) scale(.84)"><g class="el"><path d="M56 206c-4-44 12-68 44-68s48 24 44 68z" fill="var(--sh)"/><svg x="82" y="172" width="36" height="32" viewBox="0 0 100 88.04" fill="var(--shm)"><use href="#mark"/></svg>
+      <g class="el__h"><g class="ear ear--l"><path d="M66 50C40 26 4 40 4 78c0 36 26 58 48 48 14-6 20-30 18-50z" fill="var(--el)"/><path d="M58 60C42 44 18 52 18 78c0 24 16 40 30 34 10-5 14-22 12-36z" fill="var(--eli)"/></g>
+      <g class="ear ear--r"><path d="M134 50c26-24 62-10 62 28 0 36-26 58-48 48-14-6-20-30-18-50z" fill="var(--el)"/><path d="M142 60c16-16 40-8 40 18 0 24-16 40-30 34-10-5-14-22-12-36z" fill="var(--eli)"/></g>
+      <path d="M92 32c-2-10 2-16 8-20M100 31c0-8 4-13 11-15" stroke="var(--eld)" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <path d="M100 28c32 0 50 22 50 54 0 36-20 58-50 58s-50-22-50-58c0-32 18-54 50-54z" fill="var(--el)"/>
+      <path class="m-ok" d="M116 116q12 3 17-9" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" fill="none"/><path class="m-no" d="M117 118q8-9 16-3" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <g class="eye" fill="var(--ink)"><circle cx="76" cy="82" r="7"/><circle cx="124" cy="82" r="7"/></g><g fill="#fff"><circle cx="78.500" cy="79.500" r="2.300"/><circle cx="126.500" cy="79.500" r="2.300"/></g>
+      <path class="m-no" d="M66 69l14-7M134 69l-14-7" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#F78FA0" opacity=".55"><circle cx="64" cy="99" r="7"/><circle cx="136" cy="99" r="7"/></g>
+      <path d="M84 110l-3 17q9 1 11-10zM116 110l3 17q-9 1-11-10z" fill="#fff"/>
+      <g class="trk" fill="none" stroke-linecap="round"><path d="M100 98C100 158 34 172 24 134" stroke="var(--eld)" stroke-width="29"/><path d="M100 98C100 158 34 172 24 134" stroke="var(--el)" stroke-width="23"/><path d="M92 104q8 4 16 0M92 115q8 4 16 0" stroke="var(--eld)" stroke-width="3"/></g></g></g></g>
+      <g transform="translate(-14 108) scale(.56)"><path d="M64 96V58a36 36 0 0 1 72 0v38" stroke="var(--ink)" stroke-width="9"/>
+      <path d="M31 80h138l11 18H20z" fill="var(--ink)"/>
+      <g class="bx" style="--w:.1s"><g transform="rotate(-8 58 78)"><rect x="32" y="46" width="52" height="64" rx="7" fill="#fff"/><path d="M52 46h12v22H52z" fill="#A48BDD"/></g></g>
+      <g class="bx" style="--w:.45s"><g transform="rotate(8 142 76)"><rect x="116" y="50" width="52" height="60" rx="7" fill="#A48BDD"/><path d="M136 50h12v22h-12z" fill="#fff"/></g></g>
+      <g class="bx" style="--w:.8s"><rect x="76" y="26" width="50" height="84" rx="7" fill="#F6F5F8"/><path d="M95 26h12v22H95z" fill="#F0442E"/></g>
+      <path d="M20 96h160l11 124c.8 9-5 16-14 16H23c-9 0-14.800-7-14-16z" fill="var(--v)"/>
+      <svg x="58" y="130" width="84" height="74" viewBox="0 0 100 88.04" fill="#fff"><use href="#mark"/></svg>
+      <g class="bdg"><circle cx="176" cy="100" r="25" stroke="#fff" stroke-width="5"/><text id="bdg" x="176" y="110" text-anchor="middle" font-size="28" font-weight="750" fill="#fff">0</text></g></g>
+      <g fill="var(--ink)" stroke="#fff" stroke-width="3" stroke-linejoin="round">
+        <path class="cu c1" style="--x:14px;--y:10px" d="M-48 22l30 11-13 6-6 13z"/>
+        
+        <path class="cu c3" style="--x:10px;--y:-12px;--w:-3s" d="M-52 176l28-14-8 30-7-12z"/>
+      </g>
+    </svg>
+  </div>
+  <div class="demo" id="demo">
+    <div class="demo__k"><span><i class="dot"></i>Pregledi</span><span class="s"><i class="dot dot--s"></i>Prodaja</span></div>
+    <svg class="demo__g" viewBox="0 0 320 170" aria-hidden="true" fill="none" stroke-linecap="round">
+      <path d="M0 42h320M0 97h320M0 152h320" stroke="#E0DCE8" stroke-width="1"/>
+      <path class="g-v" pathLength="1" d="M4 140C40 130 60 112 95 108S150 84 185 70S250 40 312 22" stroke="var(--vis)" stroke-width="5"/>
+      <path class="g-0" pathLength="1" d="M4 152C60 149 120 154 180 151S260 153 312 151" stroke="#F0442E" stroke-width="5"/>
+      <path class="g-1" pathLength="1" d="M4 152C90 150 120 150 165 128S250 70 312 46" stroke="var(--v)" stroke-width="5"/>
+      <circle class="g-p" cx="312" cy="46" r="8" fill="var(--v)" stroke="#fff" stroke-width="3"/>
+    </svg>
+    <button class="sw" id="sw" type="button" role="switch" aria-checked="false"><span>Prodajni sistem</span><i aria-hidden="true"></i></button>
+  </div>
+</section>
+
+<section class="wrap stats" aria-label="Iskustvo">
+  <p><b data-n>7+</b><span>godina u e‑commerceu</span></p>
+  <p><b data-n>150+</b><span>e‑commerce biznisa</span></p>
+  <p><b data-n>8</b><span>delova sistema</span></p>
+</section>
+
+<section class="wrap say" aria-label="Šta nudimo">
+  <h2 class="lit">Šta sve nudimo? <em>Ništa.</em> Ne nudimo usluge. Sagledavamo tvoj biznis od nule i pravimo prodaju.</h2>
+</section>
+
+<section class="wrap" id="racunica" aria-labelledby="h-calc">
+  <div class="calc">
+    <div class="calc__a">
+      <h2 id="h-calc">Da li je ROAS 3x dobar?</h2>
+      <p class="lead">Zavisi od marže. Pomeri klizač.</p>
+      <div class="calc__l"><label for="marza">Marža pre reklama</label><output id="marza-val" for="marza">25%</output></div>
+      <input class="rng" id="marza" type="range" min="15" max="80" step="1" value="25" aria-valuetext="25%">
+    </div>
+    <div class="res__o"><div class="say1" id="kaze" data-state="minus" aria-hidden="true"><div class="peek"><svg class="ele" viewBox="0 0 200 206" aria-hidden="true"><g class="el"><path d="M56 206c-4-44 12-68 44-68s48 24 44 68z" fill="var(--sh)"/><svg x="82" y="172" width="36" height="32" viewBox="0 0 100 88.04" fill="var(--shm)"><use href="#mark"/></svg>
+      <g class="el__h"><g class="ear ear--l"><path d="M66 50C40 26 4 40 4 78c0 36 26 58 48 48 14-6 20-30 18-50z" fill="var(--el)"/><path d="M58 60C42 44 18 52 18 78c0 24 16 40 30 34 10-5 14-22 12-36z" fill="var(--eli)"/></g>
+      <g class="ear ear--r"><path d="M134 50c26-24 62-10 62 28 0 36-26 58-48 48-14-6-20-30-18-50z" fill="var(--el)"/><path d="M142 60c16-16 40-8 40 18 0 24-16 40-30 34-10-5-14-22-12-36z" fill="var(--eli)"/></g>
+      <path d="M92 32c-2-10 2-16 8-20M100 31c0-8 4-13 11-15" stroke="var(--eld)" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <path d="M100 28c32 0 50 22 50 54 0 36-20 58-50 58s-50-22-50-58c0-32 18-54 50-54z" fill="var(--el)"/>
+      <path class="m-ok" d="M116 116q12 3 17-9" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" fill="none"/><path class="m-no" d="M117 118q8-9 16-3" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <g class="eye" fill="var(--ink)"><circle cx="76" cy="82" r="7"/><circle cx="124" cy="82" r="7"/></g><g fill="#fff"><circle cx="78.500" cy="79.500" r="2.300"/><circle cx="126.500" cy="79.500" r="2.300"/></g>
+      <path class="m-no" d="M66 69l14-7M134 69l-14-7" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#F78FA0" opacity=".55"><circle cx="64" cy="99" r="7"/><circle cx="136" cy="99" r="7"/></g>
+      <path d="M84 110l-3 17q9 1 11-10zM116 110l3 17q-9 1-11-10z" fill="#fff"/>
+      <g class="trk" fill="none" stroke-linecap="round"><path d="M100 98C100 128 95 150 114 158" stroke="var(--eld)" stroke-width="29"/><path d="M100 98C100 128 95 150 114 158" stroke="var(--el)" stroke-width="23"/><path d="M92 104q8 4 16 0M92 115q8 4 16 0" stroke="var(--eld)" stroke-width="3"/></g></g></g></svg></div><p id="kaze-t">Ovde plaćaš da bi prodavao.</p></div>
+    <div class="res" id="res" data-state="minus">
+      <output id="calc-out" for="marza" aria-live="polite"><span class="res__w" id="calc-w">Gubiš</span> <span class="res__n" id="calc-n">8,3 €</span> <span class="res__s">na 100 € prodaje</span></output>
+      <div class="bar" id="bar" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
+      <div class="key" aria-hidden="true"><span><i class="k1"></i>Troškovi</span><span><i class="k2"></i>Reklama</span><span><i class="k3"></i><b id="calc-k">Gubitak</b></span></div>
+    </div></div>
+  </div>
+</section>
+
+<section class="wrap" id="sistem" aria-labelledby="h-sistem">
+  <h2 id="h-sistem">Jedan sistem. <span class="v">8 delova.</span></h2>
+  <p class="lead">Dodirni deo da vidiš šta radimo.</p>
+  <div class="grid" id="grid">
+    <article class="tile" data-t="Winner proizvod"><svg viewBox="0 0 152 108" aria-hidden="true"><g fill="var(--lil)"><rect x="22" y="58" width="24" height="24" rx="7"/><rect x="50" y="58" width="24" height="24" rx="7"/><rect x="106" y="58" width="24" height="24" rx="7"/></g><g class="a" style="--n:win;--w:0s;--t:4s"><rect x="78" y="58" width="24" height="24" rx="7" fill="var(--v)"/><path d="M84.500 70l4 4 7-7.500" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg><h3><button type="button" aria-haspopup="dialog">Winner proizvod</button></h3><div class="more"><p>Analiziramo ponudu, tržište i konkurenciju, pa testiramo okvirno 5–6 proizvoda.</p><ul><li>potražnja i trendovi</li><li>nabavna i prodajna cena</li><li>marža</li><li>konkurencija</li><li>ROAS i cena kupca</li><li>konverzija</li><li>ponovljene kupovine</li></ul></div></article>
+    <article class="tile" data-t="Ponuda"><svg viewBox="0 0 152 108" aria-hidden="true"><rect x="28" y="38" width="42" height="42" rx="11" fill="var(--v)"/><path d="M80 59h10M85 54v10" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/><g class="a" style="--n:slot;--w:0s;--t:4s"><rect x="100" y="30" width="26" height="22" rx="7" fill="var(--lil)"/></g><g class="a" style="--n:slot;--w:0.35s;--t:4s"><rect x="100" y="58" width="26" height="22" rx="7" fill="var(--lil)"/></g></svg><h3><button type="button" aria-haspopup="dialog">Ponuda</button></h3><div class="more"><p>Dižemo prosečan iznos porudžbine i profit po kupcu.</p><ul><li>cena i paketi</li><li>upsell</li><li>cross-sell</li><li>downsell</li></ul></div></article>
+    <article class="tile" data-t="Izlazak na tržište"><svg viewBox="0 0 152 108" aria-hidden="true"><g fill="var(--lil)"><rect x="26" y="66" width="30" height="18" rx="6"/><rect x="60" y="48" width="30" height="36" rx="6"/><rect x="94" y="28" width="30" height="56" rx="6"/></g><circle cx="41" cy="54" r="9" fill="var(--v)" class="a" style="--n:hop;--w:0s;--t:4.6s"/></svg><h3><button type="button" aria-haspopup="dialog">Izlazak na tržište</button></h3><div class="more"><p>Krećemo pristupačnim proizvodom koji olakšava prvu kupovinu. Kad stekneš poverenje, uvodiš skuplje. I prvi proizvod mora imati računicu.</p></div></article>
+    <article class="tile" data-t="Prodavnica"><svg viewBox="0 0 152 108" aria-hidden="true"><rect x="50" y="14" width="52" height="82" rx="11" fill="#fff"/><rect x="57" y="21" width="38" height="34" rx="6" fill="var(--lil)"/><rect x="57" y="61" width="24" height="5" rx="2.500" fill="#DDD3F2"/><rect x="57" y="73" width="38" height="14" rx="6" fill="var(--v)"/><g class="a" style="--n:ok;--w:0s;--t:4s"><circle cx="95" cy="26" r="13" fill="var(--v)" stroke="#fff" stroke-width="3"/><path d="M89.500 26l4 4 7-7.500" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><circle cx="88" cy="82" r="8" fill="#F0442E" class="a" style="--n:tap;--w:0s;--t:4s"/></svg><h3><button type="button" aria-haspopup="dialog">Prodavnica</button></h3><div class="more"><p>Prodavnica koja pretvara posetu u kupovinu.</p><ul><li>struktura i produktne stranice</li><li>vizuelni identitet</li><li>prodajni tekstovi</li><li>landing i funnel</li><li>checkout</li><li>upsell i cross-sell</li><li>optimizacija konverzije</li></ul></div></article>
+    <article class="tile" data-t="Foto i video"><svg viewBox="0 0 152 108" aria-hidden="true"><g class="a" style="--n:reel;--w:0s;--t:5s"><rect x="11" y="20" width="38" height="66" rx="10" fill="var(--lil)"/><path d="M25 44l13 9-13 9z" fill="var(--v)" stroke="var(--v)" stroke-width="3" stroke-linejoin="round"/><rect x="57" y="20" width="38" height="66" rx="10" fill="var(--v)"/><path d="M71 44l13 9-13 9z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><rect x="103" y="20" width="38" height="66" rx="10" fill="var(--lil)"/><path d="M117 44l13 9-13 9z" fill="var(--v)" stroke="var(--v)" stroke-width="3" stroke-linejoin="round"/><rect x="149" y="20" width="38" height="66" rx="10" fill="var(--v)"/><path d="M163 44l13 9-13 9z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><rect x="195" y="20" width="38" height="66" rx="10" fill="var(--lil)"/><path d="M209 44l13 9-13 9z" fill="var(--v)" stroke="var(--v)" stroke-width="3" stroke-linejoin="round"/></g></svg><h3><button type="button" aria-haspopup="dialog">Foto i video</button></h3><div class="more"><p>Svaki sadržaj ima ulogu u prodaji. Tempo prati ono što pokazuju reklame, a ne kalendar.</p><ul><li>kreativna strategija</li><li>scenariji i hookovi</li><li>fotografije i short-form video</li><li>glumci i kreatori</li><li>testiranje koncepata</li></ul></div></article>
+    <article class="tile" data-t="Media buying"><svg viewBox="0 0 152 108" aria-hidden="true"><rect x="28" y="64" width="19" height="20" rx="6" fill="var(--lil)" class="a" style="--n:rise;--w:0.0s;transform-origin:50% 100%"/><rect x="53" y="52" width="19" height="32" rx="6" fill="var(--lil)" class="a" style="--n:rise;--w:0.12s;transform-origin:50% 100%"/><rect x="78" y="40" width="19" height="44" rx="6" fill="var(--lil)" class="a" style="--n:rise;--w:0.24s;transform-origin:50% 100%"/><rect x="103" y="22" width="19" height="62" rx="6" fill="var(--v)" class="a" style="--n:rise;--w:0.36s;transform-origin:50% 100%"/></svg><h3><button type="button" aria-haspopup="dialog">Media buying</button></h3><div class="more"><p>Vodimo Meta kampanje, a kad ima smisla i Google Ads i retargeting. Gledamo profit i cenu kupca, ne samo klikove.</p></div></article>
+    <article class="tile" data-t="Email"><svg viewBox="0 0 152 108" aria-hidden="true"><g class="a" style="--n:mail;--w:0s;--t:4s"><rect x="38" y="32" width="76" height="52" rx="12" fill="var(--v)"/><path d="M48 45l28 20 28-20" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><circle cx="113" cy="32" r="10" fill="var(--lil)" stroke="var(--soft)" stroke-width="4" class="a" style="--n:show;--w:0.4s;--t:4s"/></svg><h3><button type="button" aria-haspopup="dialog">Email</button></h3><div class="more"><p>Kanale uvodimo etapno, kad osnovna prodaja radi.</p><ul><li>welcome flow</li><li>abandoned cart</li><li>post-purchase</li><li>win-back</li><li>influencer i UGC marketing</li></ul></div></article>
+    <article class="tile" data-t="Admin panel"><svg viewBox="0 0 152 108" aria-hidden="true"><rect x="28" y="20" width="96" height="18" rx="7" fill="#fff"/><rect x="36" y="26.5" width="44" height="5" rx="2.500" fill="var(--lil)"/><circle cx="112" cy="29" r="6" fill="var(--v)" class="a" style="--n:show;--w:0.0s"/><rect x="28" y="44" width="96" height="18" rx="7" fill="#fff"/><rect x="36" y="50.5" width="35" height="5" rx="2.500" fill="var(--lil)"/><circle cx="112" cy="53" r="6" fill="var(--v)" class="a" style="--n:show;--w:0.3s"/><rect x="28" y="68" width="96" height="18" rx="7" fill="#fff"/><rect x="36" y="74.5" width="26" height="5" rx="2.500" fill="var(--lil)"/><circle cx="112" cy="77" r="6" fill="var(--v)" class="a" style="--n:show;--w:0.6s"/></svg><h3><button type="button" aria-haspopup="dialog">Admin panel</button></h3><div class="more"><p>Automatizujemo obradu porudžbina, da manje radiš ručno i da brojke budu na jednom mestu.</p></div></article>
+  </div>
+</section>
+
+<section class="wrap" id="publika" aria-labelledby="h-pub">
+  <div class="aud">
+    <div class="aud__t">
+      <h2 id="h-pub">Svaka kreativa govori <span class="v">drugom kupcu.</span></h2>
+      <p class="lead">Ne prodaje se svaki proizvod ili usluga isto. Funnel i video zavise od cene, publike i svesti kupca.</p>
+    </div>
+    <div class="aud__r">
+      <div class="heat" id="heat">
+      <div class="ht ht--c ht__p"><h3><svg viewBox="0 0 14 22" aria-hidden="true"><path d="M7 1.500a3 3 0 0 1 3 3v8.200a5 5 0 1 1-6 0V4.500a3 3 0 0 1 3-3z" fill="#fff"/><circle cx="7" cy="16.500" r="3.300" fill="currentColor"/><rect x="5.600" y="12.6" width="2.800" height="3.4" rx="1.400" fill="currentColor"/></svg>Hladna publika</h3><span>Još ne traži</span></div>
+      <div class="ht ht--c ht__l"><details name="svest" open><summary><span><b>Unaware</b>Ne vidi problem</span><svg aria-hidden="true"><use href="#plus"/></svg></summary><div class="ht__b"><h4>Šta kupac misli</h4><p class="ht__q">„Meni je ovo sasvim normalno. Nemam šta da rešavam.“</p><h4>Cilj oglasa</h4><p>Pomozi kupcu da primeti problem u svakodnevnoj situaciji koju prepoznaje.</p></div></details></div>
+      <div class="ht ht--c ht__l"><details name="svest"><summary><span><b>Problem aware</b>Prepoznaje problem</span><svg aria-hidden="true"><use href="#plus"/></svg></summary><div class="ht__b"><h4>Šta kupac misli</h4><p class="ht__q">„Opet isti problem. Više ne znam šta ga izaziva.“</p><h4>Cilj oglasa</h4><p>Objasni zašto se problem javlja i kako da ga kupac lakše prati.</p></div></details></div>
+      <div class="ht ht--w ht__p"><h3><svg viewBox="0 0 14 22" aria-hidden="true"><path d="M7 1.500a3 3 0 0 1 3 3v8.200a5 5 0 1 1-6 0V4.500a3 3 0 0 1 3-3z" fill="#fff"/><circle cx="7" cy="16.500" r="3.300" fill="currentColor"/><rect x="5.600" y="8.9" width="2.800" height="7.0" rx="1.400" fill="currentColor"/></svg>Mlaka publika</h3><span>Poredi i razmišlja</span></div>
+      <div class="ht ht--w ht__l"><details name="svest"><summary><span><b>Solution aware</b>Poredi rešenja</span><svg aria-hidden="true"><use href="#plus"/></svg></summary><div class="ht__b"><h4>Šta kupac misli</h4><p class="ht__q">„Već sam probao par rešenja. Po čemu da biram sledeće?“</p><h4>Cilj oglasa</h4><p>Pokaži po čemu se rešenja razlikuju i šta treba uporediti pre kupovine.</p></div></details></div>
+      <div class="ht ht--w ht__l"><details name="svest"><summary><span><b>Product aware</b>Razmatra proizvod</span><svg aria-hidden="true"><use href="#plus"/></svg></summary><div class="ht__b"><h4>Šta kupac misli</h4><p class="ht__q">„Svi hvale ovaj proizvod. A šta ako je samo dobra reklama?“</p><h4>Cilj oglasa</h4><p>Odgovori na sumnju. Pokaži dokaze i iskreno reci šta proizvod ne može.</p></div></details></div>
+      <div class="ht ht--h ht__p"><h3><svg viewBox="0 0 14 22" aria-hidden="true"><path d="M7 1.500a3 3 0 0 1 3 3v8.200a5 5 0 1 1-6 0V4.500a3 3 0 0 1 3-3z" fill="#fff"/><circle cx="7" cy="16.500" r="3.300" fill="currentColor"/><rect x="5.600" y="4.0" width="2.800" height="12.0" rx="1.400" fill="currentColor"/></svg>Vruća publika</h3><span>Spremna da kupi</span></div>
+      <div class="ht ht--h ht__l"><details name="svest"><summary><span><b>Most aware</b>Spreman da poruči</span><svg aria-hidden="true"><use href="#plus"/></svg></summary><div class="ht__b"><h4>Šta kupac misli</h4><p class="ht__q">„Hoću da probam. Šta mi treba za početak?“</p><h4>Cilj oglasa</h4><p>Jasno pokaži šta kupac dobija i olakšaj mu prvu porudžbinu.</p></div></details></div>
+      </div>
+      <p class="aud__e">Prvo utvrdimo gde je tvoj kupac, pa tek onda snimamo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="slon" aria-labelledby="h-raz">
+  <h2 id="h-raz">Ajkula ili <span class="v">slon?</span></h2>
+  <p class="lead">Druge agencije su ajkule. Mi smo slon: smireni, staloženi i fokusirani na tebe.</p>
+  <p class="tap">Dodirni red da vidiš kako to izgleda.</p>
+  <div class="vs">
+    <div class="duo" id="duo" data-k="1">
+      <div class="duo__s"><p class="duo__b" id="kaze-a">Potpiši ovde. Odmah!</p><div class="duo__z" aria-hidden="true"><svg class="shk" viewBox="0 0 180 150" fill="none">
+          <path class="wav wav--b" d="M-420 112q16-12 32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0V170H-420z" fill="var(--mid)" opacity=".45"/>
+          <g class="dive"><g class="swim"><g class="bite">
+            <path d="M34 34L52-2c12 8 24 18 32 30z" fill="#69738F"/>
+            <path d="M86 82c22 0 42 4 58 8-10 20-40 32-78 32H-420V84z" fill="#E6E9F1" class="jaw"/><path d="M84 84l58 7c-14 6-32 8-54 4z" fill="#C22B1D" class="jaw"/>
+            <path d="M100 87l5-9 6 10 5-8 6 10 5-7 5 9z" fill="#fff" class="jaw"/>
+            <path d="M-420 44L-30 40C20 22 76 16 118 30c24 8 42 22 48 34-14 10-36 14-56 14-10 0-18 2-24 8-10 10-60 14-116 12H-420z" fill="#8892AF"/>
+            <path d="M96 78l6 11 6-11 6 11 6-12 6 10 6-12 5 9 5-12c-12 5-28 6.500-46 6z" fill="#fff"/>
+            <path d="M50 50q-8 14 0 28M62 48q-8 15 0 30M74 47q-7 14 0 28" stroke="#69738F" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="116" cy="51" r="10" fill="#fff"/><circle class="pup" cx="119" cy="52" r="5" fill="var(--sea)"/><text class="pupe" x="116.500" y="57.500" text-anchor="middle" font-size="18" font-weight="800" fill="#17803D">€</text><path class="brw" d="M101 38l27 8" stroke="var(--sea)" stroke-width="5" stroke-linecap="round"/>
+            <g class="p1"><g transform="rotate(7 128 84)"><rect x="104" y="82" width="46" height="56" rx="4" fill="#fff"/><path d="M111 92h32M111 100h32M111 108h20" stroke="#B9BFCE" stroke-width="3.500" stroke-linecap="round"/><path d="M111 119l6 7M117 119l-6 7M122 126h21" stroke="#F0442E" stroke-width="3.500" stroke-linecap="round"/></g></g>
+            <g class="p2" fill="#fff" font-weight="800" text-anchor="middle"><text class="q1" x="98" y="16" font-size="24">?</text><text class="q2" x="128" y="8" font-size="36">?</text><text class="q3" x="154" y="28" font-size="26">?</text></g>
+            <g class="p3"><path d="M122 84l34-19q5-2 5 4v46q0 6-5 4l-34-19z" fill="#fff" stroke="var(--sea)" stroke-width="4" stroke-linejoin="round"/><ellipse cx="160" cy="92" rx="7" ry="26" fill="#F0442E" stroke="var(--sea)" stroke-width="4"/></g>
+            <g class="p4"><path d="M88 26L112-24l12 56q-18-9-36-6z" fill="#F0442E"/><path d="M96 9l22 5M103-6l12 3" stroke="#fff" stroke-width="5"/><circle cx="112" cy="-24" r="7" fill="#FFC93C"/></g>
+          </g></g></g>
+          <g class="konf"><rect x="-6" y="-60" width="7" height="11" rx="2" fill="#FFC93C" style="--w:0s"/><rect x="18" y="-60" width="7" height="11" rx="2" fill="#fff" style="--w:0.5s"/><rect x="40" y="-60" width="7" height="11" rx="2" fill="#F0442E" style="--w:0.2s"/><rect x="62" y="-60" width="7" height="11" rx="2" fill="#A48BDD" style="--w:0.8s"/><rect x="84" y="-60" width="7" height="11" rx="2" fill="#FFC93C" style="--w:0.35s"/><rect x="112" y="-60" width="7" height="11" rx="2" fill="#fff" style="--w:0.1s"/><rect x="134" y="-60" width="7" height="11" rx="2" fill="#A48BDD" style="--w:0.6s"/><rect x="156" y="-60" width="7" height="11" rx="2" fill="#F0442E" style="--w:0.4s"/><rect x="170" y="-60" width="7" height="11" rx="2" fill="#FFC93C" style="--w:0.9s"/></g>
+          <path class="wav" d="M-420 126q20-20 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0V170H-420z" fill="var(--sea2)"/>
+          <g class="pljus" fill="#fff"><circle cx="64" cy="120" r="5" style="--x:-34px;--y:-46px"/><circle cx="84" cy="118" r="4" style="--x:-12px;--y:-64px"/><circle cx="104" cy="118" r="6" style="--x:12px;--y:-58px"/><circle cx="124" cy="120" r="4" style="--x:36px;--y:-40px"/></g></svg></div></div>
+      <div class="duo__e"><svg class="obala" viewBox="0 0 14 320" preserveAspectRatio="none" aria-hidden="true"><path d="M15 0H8q-8 10 0 20t0 20q-8 10 0 20t0 20q-8 10 0 20t0 20q-8 10 0 20t0 20q-8 10 0 20t0 20q-8 10 0 20t0 20q-8 10 0 20t0 20q-8 10 0 20t0 20H15z" fill="var(--lil)"/></svg><p class="duo__b" id="kaze-s">Čekaj da prvo vidim tvoj biznis.</p><div class="duo__z" id="slonce" aria-hidden="true"><svg class="ele" viewBox="0 0 200 206"><g class="el"><path d="M56 206c-4-44 12-68 44-68s48 24 44 68z" fill="var(--sh)"/><svg x="82" y="172" width="36" height="32" viewBox="0 0 100 88.04" fill="var(--shm)"><use href="#mark"/></svg>
+      <g class="el__h"><g class="ear ear--l"><path d="M66 50C40 26 4 40 4 78c0 36 26 58 48 48 14-6 20-30 18-50z" fill="var(--el)"/><path d="M58 60C42 44 18 52 18 78c0 24 16 40 30 34 10-5 14-22 12-36z" fill="var(--eli)"/></g>
+      <g class="ear ear--r"><path d="M134 50c26-24 62-10 62 28 0 36-26 58-48 48-14-6-20-30-18-50z" fill="var(--el)"/><path d="M142 60c16-16 40-8 40 18 0 24-16 40-30 34-10-5-14-22-12-36z" fill="var(--eli)"/></g>
+      <path d="M92 32c-2-10 2-16 8-20M100 31c0-8 4-13 11-15" stroke="var(--eld)" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <path d="M100 28c32 0 50 22 50 54 0 36-20 58-50 58s-50-22-50-58c0-32 18-54 50-54z" fill="var(--el)"/>
+      <path class="m-ok" d="M116 116q12 3 17-9" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" fill="none"/><path class="m-no" d="M117 118q8-9 16-3" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <g class="eye" fill="var(--ink)"><circle cx="76" cy="82" r="7"/><circle cx="124" cy="82" r="7"/></g><g fill="#fff"><circle cx="78.500" cy="79.500" r="2.300"/><circle cx="126.500" cy="79.500" r="2.300"/></g>
+      <path class="m-no" d="M66 69l14-7M134 69l-14-7" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#F78FA0" opacity=".55"><circle cx="64" cy="99" r="7"/><circle cx="136" cy="99" r="7"/></g>
+      <path d="M84 110l-3 17q9 1 11-10zM116 110l3 17q-9 1-11-10z" fill="#fff"/>
+      <g class="td"><g class="p2" transform="rotate(7 140 160)"><rect x="112" y="128" width="54" height="66" rx="9" fill="var(--ink)"/><rect x="119" y="135" width="40" height="17" rx="4" fill="#fff"/><text x="154" y="149" text-anchor="end" font-size="14" font-weight="800" fill="var(--v)">%</text><g fill="var(--eli)"><circle class="key0" cx="126" cy="162" r="4"/><circle class="key1" cx="139" cy="162" r="4"/><circle class="key2" cx="152" cy="162" r="4"/><circle class="key3" cx="126" cy="173" r="4"/><circle class="key4" cx="139" cy="173" r="4"/><circle class="key5" cx="152" cy="173" r="4"/><circle class="key6" cx="126" cy="184" r="4"/><circle class="key7" cx="139" cy="184" r="4"/><circle class="key8" cx="152" cy="184" r="4"/></g></g><g class="p3"><rect x="110" y="126" width="76" height="60" rx="9" fill="#fff" stroke="var(--ink)" stroke-width="5"/><g fill="var(--v)"><rect class="g1" x="122" y="164" width="12" height="13" rx="3"/><rect class="g2" x="141" y="153" width="12" height="24" rx="3"/><rect class="g3" x="160" y="140" width="12" height="37" rx="3"/></g></g><g class="p4"><g class="bill"><rect x="122" y="112" width="52" height="34" rx="5" fill="#fff" stroke="var(--v)" stroke-width="4"/><text x="148" y="133" text-anchor="middle" font-size="15" font-weight="800" fill="var(--v)">€</text></g><rect x="110" y="134" width="76" height="52" rx="11" fill="var(--ink)"/><path d="M186 151h-20a9 9 0 0 0 0 18h20z" fill="var(--eli)"/><circle cx="167" cy="160" r="3.500" fill="var(--ink)"/></g><g class="trk" fill="none" stroke-linecap="round"><path d="M100 98C100 128 95 150 114 158" stroke="var(--eld)" stroke-width="29"/><path d="M100 98C100 128 95 150 114 158" stroke="var(--el)" stroke-width="23"/><path d="M92 104q8 4 16 0M92 115q8 4 16 0" stroke="var(--eld)" stroke-width="3"/></g></g><g class="tu"><g class="p1"><path d="M140 104l17 19" stroke="var(--ink)" stroke-width="10" stroke-linecap="round"/><circle cx="124" cy="84" r="25" fill="#fff" stroke="var(--ink)" stroke-width="6"/><g class="look"><circle cx="124" cy="85" r="13" fill="var(--ink)"/><circle cx="129" cy="80" r="4" fill="#fff"/></g></g><g class="trk" fill="none" stroke-linecap="round"><path d="M100 98C100 152 168 170 161 122" stroke="var(--eld)" stroke-width="29"/><path d="M100 98C100 152 168 170 161 122" stroke="var(--el)" stroke-width="23"/><path d="M92 104q8 4 16 0M92 115q8 4 16 0" stroke="var(--eld)" stroke-width="3"/></g></g><g class="ts"><g class="trk" fill="none" stroke-linecap="round"><path d="M100 98C100 146 44 146 40 96" stroke="var(--eld)" stroke-width="29"/><path d="M100 98C100 146 44 146 40 96" stroke="var(--el)" stroke-width="23"/><path d="M92 104q8 4 16 0M92 115q8 4 16 0" stroke="var(--eld)" stroke-width="3"/></g></g></g></g><g class="mlaz" fill="none" stroke-linecap="round"><path pathLength="1" d="M40 84C30 0 -62 -14 -104 80" stroke="#fff" stroke-width="17"/><path pathLength="1" d="M42 80C32 4 -58 -10 -101 76" stroke="#C9DCFF" stroke-width="6"/><g class="kapi" fill="#fff"><circle cx="-104" cy="80" r="7" style="--x:-34px;--y:-30px"/><circle cx="-104" cy="80" r="5" style="--x:-8px;--y:-46px"/><circle cx="-104" cy="80" r="6" style="--x:26px;--y:-34px"/><circle cx="-104" cy="80" r="5" style="--x:-44px;--y:6px"/></g></g></svg></div></div>
+    </div>
+    <div class="vs__h" aria-hidden="true"><span>Ajkula<small>druge agencije</small></span><span>Slon<small>ecommedia</small></span></div>
+    <ul class="duo__r" id="duo-r">
+      <li><button type="button" aria-pressed="false"><span><i class="vh">Ajkula: </i>Gleda da ti proda po svaku cenu</span><span><i class="vh">Slon: </i>Prvo proverava da li može da ti pomogne</span></button></li>
+      <li><button type="button" aria-pressed="false"><span><i class="vh">Ajkula: </i>Ne pita te za maržu</span><span><i class="vh">Slon: </i>Kreće od tvoje marže i računice</span></button></li>
+      <li><button type="button" aria-pressed="false"><span><i class="vh">Ajkula: </i>Obećava rezultate samo da proda</span><span><i class="vh">Slon: </i>Kaže ti realno šta da očekuješ</span></button></li>
+      <li><button type="button" aria-pressed="false"><span><i class="vh">Ajkula: </i>Slavi ROAS</span><span><i class="vh">Slon: </i>Gleda profit</span></button></li>
+    </ul>
+  </div>
+  <a class="btn biram" id="cta-slon" href="#kontakt" data-cta="slon">Biram slona <svg aria-hidden="true"><use href="#right"/></svg></a>
+</section>
+
+<section class="wrap" id="rad" aria-labelledby="h-rad">
+  <div class="mas mas--r" id="mas-r" aria-hidden="true"><div class="mas__i"><svg class="ele" viewBox="0 0 200 206"><g class="el"><path d="M56 206c-4-44 12-68 44-68s48 24 44 68z" fill="var(--sh)"/><svg x="82" y="172" width="36" height="32" viewBox="0 0 100 88.04" fill="var(--shm)"><use href="#mark"/></svg>
+      <g class="el__h"><g class="ear ear--l"><path d="M66 50C40 26 4 40 4 78c0 36 26 58 48 48 14-6 20-30 18-50z" fill="var(--el)"/><path d="M58 60C42 44 18 52 18 78c0 24 16 40 30 34 10-5 14-22 12-36z" fill="var(--eli)"/></g>
+      <g class="ear ear--r"><path d="M134 50c26-24 62-10 62 28 0 36-26 58-48 48-14-6-20-30-18-50z" fill="var(--el)"/><path d="M142 60c16-16 40-8 40 18 0 24-16 40-30 34-10-5-14-22-12-36z" fill="var(--eli)"/></g>
+      <path d="M92 32c-2-10 2-16 8-20M100 31c0-8 4-13 11-15" stroke="var(--eld)" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <path d="M100 28c32 0 50 22 50 54 0 36-20 58-50 58s-50-22-50-58c0-32 18-54 50-54z" fill="var(--el)"/>
+      <path class="m-ok" d="M116 116q12 3 17-9" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" fill="none"/><path class="m-no" d="M117 118q8-9 16-3" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <g class="eye" fill="var(--ink)"><circle cx="76" cy="82" r="7"/><circle cx="124" cy="82" r="7"/></g><g fill="#fff"><circle cx="78.500" cy="79.500" r="2.300"/><circle cx="126.500" cy="79.500" r="2.300"/></g>
+      <path class="m-no" d="M66 69l14-7M134 69l-14-7" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#F78FA0" opacity=".55"><circle cx="64" cy="99" r="7"/><circle cx="136" cy="99" r="7"/></g>
+      <path d="M84 110l-3 17q9 1 11-10zM116 110l3 17q-9 1-11-10z" fill="#fff"/>
+      <g class="td"><g class="trk" fill="none" stroke-linecap="round"><path d="M100 98C100 128 95 150 114 158" stroke="var(--eld)" stroke-width="29"/><path d="M100 98C100 128 95 150 114 158" stroke="var(--el)" stroke-width="23"/><path d="M92 104q8 4 16 0M92 115q8 4 16 0" stroke="var(--eld)" stroke-width="3"/></g></g><g class="ts"><g class="trk" fill="none" stroke-linecap="round"><path d="M100 98C100 146 44 146 40 96" stroke="var(--eld)" stroke-width="29"/><path d="M100 98C100 146 44 146 40 96" stroke="var(--el)" stroke-width="23"/><path d="M92 104q8 4 16 0M92 115q8 4 16 0" stroke="var(--eld)" stroke-width="3"/></g></g></g></g><g class="mas__k" fill="#7FB0FF"><circle cx="40" cy="78" r="7" style="--x:-40px;--y:-60px"/><circle cx="40" cy="78" r="5" style="--x:-10px;--y:-78px"/><circle cx="40" cy="78" r="8" style="--x:18px;--y:-66px"/><circle cx="40" cy="78" r="5" style="--x:44px;--y:-46px"/><circle cx="40" cy="78" r="6" style="--x:-62px;--y:-34px"/></g></svg><p>Strpljivo, korak po korak.</p></div></div>
+  <h2 id="h-rad">Kako radimo</h2>
+  <ol class="steps">
+    <li><b>Konsultacija</b><span>Upoznajemo ceo tvoj biznis.</span></li>
+    <li><b>Funnel</b><span>Tražimo gde se prodaja gubi.</span></li>
+    <li><b>Plan</b><span>Šta prvo popravljamo.</span></li>
+    <li><b>Testiranje</b><span>Proizvodi, ponude i kreative.</span></li>
+    <li><b>Odluka</b><span>Potencijal ostaje, ostalo gasimo.</span></li>
+    <li><b>Izgradnja</b><span>Ponuda, prodavnica, email.</span></li>
+    <li><b>Skaliranje</b><span>Rastemo dok profit prati.</span></li>
+  </ol>
+</section>
+
+<section class="wrap" aria-labelledby="h-fit">
+  <h2 id="h-fit">Da li je ovo za tebe?</h2>
+  <div class="fit">
+    <div class="fit__y"><h3><svg aria-hidden="true"><use href="#ok"/></svg>Jeste, ako</h3><ul><li>imaš e‑commerce biznis ili proizvod</li><li>spreman si da otvoriš brojke</li><li>menjaš ono što ne radi</li></ul></div>
+    <div class="fit__n"><h3><svg aria-hidden="true"><use href="#no"/></svg>Nije, ako</h3><ul><li>tražiš samo najjeftinije videe</li><li>nemaš budžet za testiranje</li><li>očekuješ zagarantovanu zaradu</li></ul></div>
+  </div>
+</section>
+
+<section class="wrap" id="pitanja" aria-labelledby="h-pit">
+  <h2 id="h-pit">Česta pitanja</h2>
+  <div class="faq">
+    <details name="faq"><summary>Već sam radio sa agencijom i nije uspelo.<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Zato krećemo od analize: da li je problem bio u proizvodu, ceni, ponudi, prodavnici ili oglasima.</p></details>
+    <details name="faq"><summary>Moram li da uzmem sve usluge?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Obim određujemo posle analize, prema tome šta ti stvarno koči prodaju.</p></details>
+    <details name="faq"><summary>Vežete li me ugovorom?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Ne krećemo od dugog ugovora. Uslove prve faze dogovaramo pre početka.</p></details>
+    <details name="faq"><summary>Garantujete li rezultat?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Ne. Niko pošteno ne može da garantuje prodaju. Možemo da pokažemo šta testiramo i šta brojke kažu.</p></details>
+    <details name="faq"><summary>Da li je budžet za oglase uključen?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Ne, odvojen je od naše usluge i planiramo ga unapred.</p></details>
+    <details name="faq"><summary>Tek počinjem. Da li je rano?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Javi se ako imaš proizvod i budžet za testiranje. Ako je rano, reći ćemo ti.</p></details>
+  </div>
+</section>
+
+<section class="wrap" id="kontakt" aria-labelledby="h-kon">
+  <div class="cta">
+    <div class="cta__t">
+      <h2 id="h-kon">Proveri gde ti curi novac</h2>
+      <p>Pošalji nam tri stvari u DM. Javljamo se sa prvim zapažanjima.</p>
+      <a class="btn btn--w" id="cta-final" href="https://ig.me/m/ecommedia.rs" data-cta="kontakt" data-ext>Proveri moj biznis <svg aria-hidden="true"><use href="#right"/></svg></a>
+      <p class="hint">Ne otvara se? Piši na <a href="https://www.instagram.com/ecommedia.rs/" data-cta="profil" data-ext>@ecommedia.rs</a></p>
+    </div>
+    <div class="chat">
+      <p class="me">Link prodavnice</p><p class="me">Glavni proizvod</p><p class="me">Okvirna marža</p>
+      <p class="it"><span class="ty" aria-hidden="true"><i></i><i></i><i></i></span><span class="tx">Evo prvih zapažanja.</span></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap foot"><svg viewBox="0 0 922 159.6" role="img" aria-label="ecommedia"><use href="#lockup"/></svg><a href="https://www.instagram.com/ecommedia.rs/" data-cta="dno" data-ext>@ecommedia.rs</a><span>© 2026</span></footer>
+
+<div class="dock" id="dock"><a class="btn" href="#kontakt" data-cta="traka">Zatraži analizu biznisa <svg aria-hidden="true"><use href="#right"/></svg></a></div>
+
+<div class="mas mas--d" id="mas" aria-hidden="true"><div class="mas__i"><svg class="ele" viewBox="0 0 200 206"><g class="el"><path d="M56 206c-4-44 12-68 44-68s48 24 44 68z" fill="var(--sh)"/><svg x="82" y="172" width="36" height="32" viewBox="0 0 100 88.04" fill="var(--shm)"><use href="#mark"/></svg>
+      <g class="el__h"><g class="ear ear--l"><path d="M66 50C40 26 4 40 4 78c0 36 26 58 48 48 14-6 20-30 18-50z" fill="var(--el)"/><path d="M58 60C42 44 18 52 18 78c0 24 16 40 30 34 10-5 14-22 12-36z" fill="var(--eli)"/></g>
+      <g class="ear ear--r"><path d="M134 50c26-24 62-10 62 28 0 36-26 58-48 48-14-6-20-30-18-50z" fill="var(--el)"/><path d="M142 60c16-16 40-8 40 18 0 24-16 40-30 34-10-5-14-22-12-36z" fill="var(--eli)"/></g>
+      <path d="M92 32c-2-10 2-16 8-20M100 31c0-8 4-13 11-15" stroke="var(--eld)" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <path d="M100 28c32 0 50 22 50 54 0 36-20 58-50 58s-50-22-50-58c0-32 18-54 50-54z" fill="var(--el)"/>
+      <path class="m-ok" d="M116 116q12 3 17-9" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" fill="none"/><path class="m-no" d="M117 118q8-9 16-3" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <g class="eye" fill="var(--ink)"><circle cx="76" cy="82" r="7"/><circle cx="124" cy="82" r="7"/></g><g fill="#fff"><circle cx="78.500" cy="79.500" r="2.300"/><circle cx="126.500" cy="79.500" r="2.300"/></g>
+      <path class="m-no" d="M66 69l14-7M134 69l-14-7" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#F78FA0" opacity=".55"><circle cx="64" cy="99" r="7"/><circle cx="136" cy="99" r="7"/></g>
+      <path d="M84 110l-3 17q9 1 11-10zM116 110l3 17q-9 1-11-10z" fill="#fff"/>
+      <g class="td"><g class="trk" fill="none" stroke-linecap="round"><path d="M100 98C100 128 95 150 114 158" stroke="var(--eld)" stroke-width="29"/><path d="M100 98C100 128 95 150 114 158" stroke="var(--el)" stroke-width="23"/><path d="M92 104q8 4 16 0M92 115q8 4 16 0" stroke="var(--eld)" stroke-width="3"/></g></g><g class="ts"><g class="trk" fill="none" stroke-linecap="round"><path d="M100 98C100 146 44 146 40 96" stroke="var(--eld)" stroke-width="29"/><path d="M100 98C100 146 44 146 40 96" stroke="var(--el)" stroke-width="23"/><path d="M92 104q8 4 16 0M92 115q8 4 16 0" stroke="var(--eld)" stroke-width="3"/></g></g></g></g><g class="mas__k" fill="#7FB0FF"><circle cx="40" cy="78" r="7" style="--x:-40px;--y:-60px"/><circle cx="40" cy="78" r="5" style="--x:-10px;--y:-78px"/><circle cx="40" cy="78" r="8" style="--x:18px;--y:-66px"/><circle cx="40" cy="78" r="5" style="--x:44px;--y:-46px"/><circle cx="40" cy="78" r="6" style="--x:-62px;--y:-34px"/></g></svg><p>Ćao! Skroluj, ja objašnjavam.</p></div></div>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-t"><div class="sheet__in"><button class="sheet__x" type="button" id="sheet-x" aria-label="Zatvori"><svg aria-hidden="true"><use href="#no"/></svg></button><h2 id="sheet-t" tabindex="-1"></h2><div class="sheet__s"><svg class="ele" viewBox="0 0 200 206" aria-hidden="true"><g class="el"><path d="M56 206c-4-44 12-68 44-68s48 24 44 68z" fill="var(--sh)"/><svg x="82" y="172" width="36" height="32" viewBox="0 0 100 88.04" fill="var(--shm)"><use href="#mark"/></svg>
+      <g class="el__h"><g class="ear ear--l"><path d="M66 50C40 26 4 40 4 78c0 36 26 58 48 48 14-6 20-30 18-50z" fill="var(--el)"/><path d="M58 60C42 44 18 52 18 78c0 24 16 40 30 34 10-5 14-22 12-36z" fill="var(--eli)"/></g>
+      <g class="ear ear--r"><path d="M134 50c26-24 62-10 62 28 0 36-26 58-48 48-14-6-20-30-18-50z" fill="var(--el)"/><path d="M142 60c16-16 40-8 40 18 0 24-16 40-30 34-10-5-14-22-12-36z" fill="var(--eli)"/></g>
+      <path d="M92 32c-2-10 2-16 8-20M100 31c0-8 4-13 11-15" stroke="var(--eld)" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <path d="M100 28c32 0 50 22 50 54 0 36-20 58-50 58s-50-22-50-58c0-32 18-54 50-54z" fill="var(--el)"/>
+      <path class="m-ok" d="M116 116q12 3 17-9" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" fill="none"/><path class="m-no" d="M117 118q8-9 16-3" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <g class="eye" fill="var(--ink)"><circle cx="76" cy="82" r="7"/><circle cx="124" cy="82" r="7"/></g><g fill="#fff"><circle cx="78.500" cy="79.500" r="2.300"/><circle cx="126.500" cy="79.500" r="2.300"/></g>
+      <path class="m-no" d="M66 69l14-7M134 69l-14-7" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#F78FA0" opacity=".55"><circle cx="64" cy="99" r="7"/><circle cx="136" cy="99" r="7"/></g>
+      <path d="M84 110l-3 17q9 1 11-10zM116 110l3 17q-9 1-11-10z" fill="#fff"/>
+      <g class="trk" fill="none" stroke-linecap="round"><path d="M100 98C100 128 95 150 114 158" stroke="var(--eld)" stroke-width="29"/><path d="M100 98C100 128 95 150 114 158" stroke="var(--el)" stroke-width="23"/><path d="M92 104q8 4 16 0M92 115q8 4 16 0" stroke="var(--eld)" stroke-width="3"/></g></g></g></svg><div id="sheet-b"></div></div><a class="btn" href="#kontakt" data-cta="sistem">Zatraži analizu biznisa <svg aria-hidden="true"><use href="#right"/></svg></a></div></dialog>
+
+<script>
+(function () {
+  'use strict';
+  var d = document, $ = function (i) { return d.getElementById(i); }, all = function (q, f) { [].forEach.call(d.querySelectorAll(q), f); };
+  var still = !window.matchMedia || matchMedia('(prefers-reduced-motion:reduce)').matches, IO = 'IntersectionObserver' in window;
+  /* Merenje: prazna kuka, ništa se nikome ne šalje. Ovde se povezuje Meta Pixel ili GA4. */
+  function track(n, p) { try { d.dispatchEvent(new CustomEvent('ecommedia:track', { detail: { event: n, params: p || {} } })); } catch (_) {} }
+  function tween(ms, step, done) { var t0; requestAnimationFrame(function f(t) { t0 = t0 || t; var k = Math.min(1, (t - t0) / ms); if (step(k) === false) return; if (k < 1) requestAnimationFrame(f); else if (done) done(); }); }
+
+  /* računica: na ROAS-u 3x reklama košta 33,33 € na 100 € prodaje */
+  var rng = $('marza'), res = $('res'), touched = false, ct;
+  function render() {
+    var m = +rng.value, x = m - 100 / 3, a = Math.abs(x), s = a < 0.5 ? 'nula' : x > 0 ? 'plus' : 'minus';
+    $('marza-val').textContent = m + '%'; rng.setAttribute('aria-valuetext', m + '%');
+    rng.style.setProperty('--v2', (m - 15) / 65); $('bar').style.setProperty('--m', m); res.setAttribute('data-state', s);
+    $('calc-w').textContent = s === 'nula' ? 'Na nuli si' : s === 'plus' ? 'Ostaje ti' : 'Gubiš';
+    $('calc-n').textContent = (s === 'nula' ? '0' : a.toFixed(1).replace('.', ',')) + ' €';
+    $('kaze').setAttribute('data-state', s); $('kaze-t').textContent = s === 'nula' ? 'Radiš, a ništa ti ne ostaje.' : s === 'plus' ? 'E, sad prodaja ima smisla.' : 'Ovde plaćaš da bi prodavao.';
+    $('calc-k').textContent = s === 'minus' ? 'Gubitak' : 'Tebi ostaje';
+  }
+  rng.addEventListener('input', function () { touched = true; render(); clearTimeout(ct); ct = setTimeout(function () { track('calc_change', { marza: +rng.value }); }, 800); });
+  render();
+
+  /* prekidač u hero kartici */
+  var sw = $('sw'), swT, bT = [];
+  function flip(v) { sw.setAttribute('aria-checked', v); $('hero').classList.toggle('on', v);
+    bT.forEach(clearTimeout); bT = []; if (!v || still) { $('bdg').textContent = v ? 3 : 0; return; }
+    [1, 2, 3].forEach(function (n) { bT.push(setTimeout(function () { $('bdg').textContent = n; }, 50 + n * 350)); }); }
+  sw.addEventListener('click', function () { clearTimeout(swT); flip(sw.getAttribute('aria-checked') !== 'true'); });
+
+  /* detalji o delu sistema */
+  var sh = $('sheet');
+  all('.tile', function (t) {
+    t.querySelector('button').addEventListener('click', function () {
+      $('sheet-t').textContent = t.getAttribute('data-t'); $('sheet-b').innerHTML = t.querySelector('.more').innerHTML;
+      if (sh.showModal) sh.showModal(); else sh.setAttribute('open', '');
+      sh.scrollTop = 0; $('sheet-t').focus(); track('part_open', { part: t.getAttribute('data-t') });
+    });
+  });
+  function shut() { if (sh.close) sh.close(); else sh.removeAttribute('open'); }
+  $('sheet-x').addEventListener('click', shut);
+  sh.addEventListener('click', function (e) { if (e.target === sh) shut(); });
+
+  /* publika: temperatura se puni do otvorenog nivoa */
+  var hts = [].slice.call($('heat').children), hot = -1;
+  function heat(k) { hts.forEach(function (h, i) { h.style.setProperty('--t', Math.max(0, k > hot ? i - hot - 1 : hot - i) * 0.12 + 's'); h.classList.toggle('f', i <= k); }); hot = k; }
+  hts.forEach(function (h, i) { var t = h.querySelector('details'); if (t) t.addEventListener('toggle', function () { if (t.open && (hot > -1 || still || !IO)) heat(i); }); });
+
+  /* ajkula i slon: svaki red tabele je kratka scena, na kraju slon polije ajkulu */
+  var duo = $('duo'), dr = [].slice.call(d.querySelectorAll('#duo-r button')), dT, dAuto = true, dSee = false, dK = 0, moved = 0, dW, brz = 0, bY = 0;
+  var line = [['', ''], ['Potpiši ovde. Odmah!', 'Čekaj da prvo vidim tvoj biznis.'], ['Marža? Šta je to?', 'Kolika ti je marža?'], ['10x za nedelju dana!', 'Realno? Prvo testiramo.'], ['ROAS 5x! Slavimo!', 'A koliko je tebi ostalo?'], ['Blub.', 'Hajde da vidimo tvoje brojke.']];
+  function act(k) {
+    dK = k; duo.classList.remove('go'); duo.setAttribute('data-k', k);
+    $('kaze-a').textContent = line[k][0]; $('kaze-s').textContent = line[k][1];
+    dr.forEach(function (b, i) { b.setAttribute('aria-pressed', i + 1 === k); });
+    clearTimeout(dW); duo.parentNode.setAttribute('data-w', still ? 'oba' : 'a'); if (!still) dW = setTimeout(function () { duo.parentNode.setAttribute('data-w', 's'); }, 1050);
+    void duo.offsetWidth; duo.classList.add('go');
+  }
+  function next() { clearTimeout(dT); if (dAuto && dSee && dK < 5) dT = setTimeout(function go() { if (brz > 0.2 && Date.now() - moved < 90) { dT = setTimeout(go, 50); return; } act(dK + 1); next(); }, dK ? 2650 : 0); }
+  window.addEventListener('scroll', function () { var t = Date.now(), y = window.scrollY; brz = Math.abs(y - bY) / Math.max(8, t - moved); bY = y; moved = t; }, { passive: true });
+  function pick(k) { dAuto = false; clearTimeout(dT); duo.setAttribute('aria-live', 'polite'); act(k); }
+  dr.forEach(function (b, i) { b.addEventListener('click', function () { pick(i + 1); track('duo', { red: i + 1 }); }); });
+  $('slonce').addEventListener('click', function () { pick(5); });
+  if (still || !IO) act(1);
+  else {
+    act(0);
+    new IntersectionObserver(function (es) { dSee = es[es.length - 1].isIntersecting; if (dSee) duo.classList.add('on'); next(); }, { threshold: 0.4 }).observe(duo);
+  }
+
+  /* stare i nove boje, za poređenje */
+  var skin = $('skin'), root = d.documentElement;
+  function paint() { var o = root.getAttribute('data-boje') === 'stare'; skin.querySelector('span').textContent = o ? 'Nove boje' : 'Stare boje'; d.querySelector('meta[name=theme-color]').content = o ? '#C8B2F8' : '#ffffff'; }
+  skin.addEventListener('click', function () {
+    var o = root.getAttribute('data-boje') !== 'stare';
+    if (o) root.setAttribute('data-boje', 'stare'); else root.removeAttribute('data-boje');
+    try { localStorage.setItem('boje', o ? 'stare' : 'nove'); } catch (_) {}
+    paint(); measure();
+  });
+  paint();
+
+  /* linkovi */
+  var desk = window.matchMedia && matchMedia('(hover:hover) and (pointer:fine)').matches;
+  all('[data-cta]', function (a) {
+    if (desk && a.hasAttribute('data-ext')) { a.target = '_blank'; a.rel = 'noopener'; }
+    a.addEventListener('click', function () { if (sh.open) shut(); track(a.hasAttribute('data-ext') ? 'dm_open' : 'cta_click', { pos: a.getAttribute('data-cta') }); });
+  });
+
+  /* donje dugme: samo kad nijedno pravo nije na ekranu */
+  var dock = $('dock'), seen = {}, past = false;
+  if (IO) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { seen[e.target.id] = e.isIntersecting; if (e.target.id === 'cta-hero') past = !e.isIntersecting && e.boundingClientRect.top < 100; });
+      var on = past && !seen['cta-hero'] && !seen['cta-slon'] && !seen.kontakt; dock.classList.toggle('on', on); dock.inert = !on;
+    }, { rootMargin: '-68px 0px -40px 0px' });
+    io.observe($('cta-hero')); io.observe($('cta-slon')); io.observe($('kontakt'));
+  } else dock.classList.add('on');
+
+  /* reči koje se pale uz skrol */
+  var words = [], lit = d.querySelector('.lit'), litOn = -1;
+  if (!still) (function walk(el) {
+    [].slice.call(el.childNodes).forEach(function (c) {
+      if (c.nodeType === 1) return walk(c);
+      var f = d.createDocumentFragment();
+      c.nodeValue.split(/(\s+)/).forEach(function (t) { if (!t) return; if (!t.trim()) { f.appendChild(d.createTextNode(' ')); return; } var w = d.createElement('span'); w.className = 'w'; w.textContent = t; words.push(w); f.appendChild(w); });
+      el.replaceChild(f, c);
+    });
+  })(lit);
+
+  /* jedna petlja za skrol: mere se čitaju samo kad se strana promeni */
+  var coin = $('coin'), road = $('road'), max = 1, W = 0, vh = 0, lt = 0, lh = 1, x = 0, goal = 0, run = false;
+  function measure() {
+    var y = window.scrollY, r = lit.getBoundingClientRect(); vh = window.innerHeight; W = d.documentElement.clientWidth;
+    max = Math.max(1, d.documentElement.scrollHeight - vh); lt = r.top + y; lh = r.height; read();
+  }
+  function read() {
+    var y = window.scrollY; goal = Math.min(1, Math.max(0, y / max));
+    var n = Math.round(words.length * Math.min(1, Math.max(0, (y + vh * 0.82 - lt) / (lh + vh * 0.22))));
+    if (n !== litOn) { for (var i = 0; i < words.length; i++) words[i].classList.toggle('y', i < n); litOn = n; }
+    if (!run) { run = true; requestAnimationFrame(frame); }
+  }
+  function frame() {
+    var dx = goal - x; x = still || Math.abs(dx) < 0.0005 ? goal : x + dx * 0.18;
+    var px = x * (W - 32);
+    coin.style.transform = 'translate3d(' + px.toFixed(1) + 'px,0,0) rotate(' + (px * 4.4).toFixed(0) + 'deg)';
+    road.style.transform = 'scaleX(' + ((px + 16) / W).toFixed(4) + ')';
+    if (x !== goal) requestAnimationFrame(frame); else run = false;
+  }
+  window.addEventListener('scroll', read, { passive: true }); window.addEventListener('resize', measure);
+  if ('ResizeObserver' in window) new ResizeObserver(measure).observe($('sadrzaj'));
+  measure();
+
+  if (still || !IO) { flip(true); heat(1); return; }
+  swT = setTimeout(function () { flip(true); }, 3400);
+
+  function count(b) { var full = b.textContent, n = parseInt(full, 10); tween(1200, function (k) { b.textContent = full.replace(/\d+/, Math.round(n * (1 - Math.pow(1 - k, 3)))); }, function () { b.textContent = full; }); }
+  function show() {
+    var out = $('calc-out'), stop = touched, end = function () { stop = true; out.setAttribute('aria-live', 'polite'); };
+    if (stop) return; out.setAttribute('aria-live', 'off');
+    ['pointerdown', 'touchstart', 'keydown', 'input'].forEach(function (e) { rng.addEventListener(e, end, { once: true, passive: true }); });
+    setTimeout(function () { tween(3200, function (k) { if (stop) return false; rng.value = Math.round(25 + 30 * Math.sin(Math.PI * k)); render(); }, end); }, 500);
+  }
+  var ro = new IntersectionObserver(function (es) {
+    var n = 0;
+    es.forEach(function (e) {
+      var el = e.target, over = e.boundingClientRect.bottom < 0;
+      if (!e.isIntersecting && !over) return;
+      ro.unobserve(el);
+      if (over) { el.classList.remove('r'); if (el.id === 'heat' && hot < 0) heat(1); return; }
+      el.style.setProperty('--d', /chat/.test(el.parentNode.className) || el.parentNode.className === 'itw' ? (el.className.indexOf('it') === 0 ? 3 : [].indexOf.call(el.parentNode.children, el)) * 0.35 + 's' : Math.min(n++, 7) * 0.07 + 's');
+      el.classList.add('in');
+      var b = el.querySelector('[data-n]'); if (b) count(b);
+      if (el.id === 'res') show();
+      if (el.id === 'heat' && hot < 0) heat([].findIndex.call(hts, function (h) { return h.querySelector('details[open]'); }));
+    });
+  }, { rootMargin: '0px 0px -5% 0px' });
+  all('main section > h2:not(.lit),main section > .lead,.aud__t,.stats p,.calc__a,.res,.say1,.tile,.vs,.biram,.steps li,.fit > div,.heat,.aud__e,.faq details,.cta__t,.chat p', function (el) { el.classList.add('r'); ro.observe(el); });
+  /* slonče maskota: iskoči na prelazu između sekcija, kaže nešto kratko i skloni se */
+  var haha = ['Tu-tuuu!', 'Hihi, golicaš me!', 'Slon pamti sve. I tvoju maržu.'], hI = 0;
+  function maskota(el, ms, bye) {
+    var T; function out(t) { clearTimeout(T); T = setTimeout(function () { el.classList.remove('on', 'live', 'tu'); if (bye) bye(); }, t); }
+    el.querySelector('.ele').addEventListener('click', function () { el.querySelector('p').textContent = haha[hI++ % haha.length]; el.classList.remove('tu'); void el.offsetWidth; el.classList.add('tu'); out(1900); track('maskota', { dodir: hI }); });
+    return function () { el.classList.add('on', 'live'); out(ms); };
+  }
+  /* 1: čim krene skrol, slonče iskoči iz prvog ekrana i vrati se u njega */
+  var hero = $('hero'), cao = maskota($('mas'), 2300, function () { hero.classList.remove('van'); });
+  function prvi() { if (window.scrollY < 24) return; window.removeEventListener('scroll', prvi); if (window.scrollY < window.innerHeight) { hero.classList.add('van'); cao(); } }
+  window.addEventListener('scroll', prvi, { passive: true });
+  /* 2: proviri zdesna iznad „Kako radimo“, u prazan prostor */
+  var korak = maskota($('mas-r'), 3200);
+  var mo = new IntersectionObserver(function (es) { if (es[es.length - 1].isIntersecting) { mo.disconnect(); korak(); } }, { rootMargin: '0px 0px -22% 0px' });
+  mo.observe($('h-rad'));
+
+  var lo = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('live', e.isIntersecting); }); });
+  all('.tile,.bag,.duo,.say1,.itw', function (el) { lo.observe(el); });
+})();
+</script>
+</body>
+</html>
