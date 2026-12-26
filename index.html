@@ -622,6 +622,7 @@ main > .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-
       <path d="M84 110l-3 17q9 1 11-10zM116 110l3 17q-9 1-11-10z" fill="#fff"/>
       <g class="trk" fill="none" stroke-linecap="round"><path d="M100 98C100 128 95 150 114 158" stroke="var(--eld)" stroke-width="29"/><path d="M100 98C100 128 95 150 114 158" stroke="var(--el)" stroke-width="23"/><path d="M92 104q8 4 16 0M92 115q8 4 16 0" stroke="var(--eld)" stroke-width="3"/></g></g></g></svg><div id="sheet-b"></div></div><a class="btn" href="#kontakt" data-cta="sistem">Zatraži analizu biznisa <svg aria-hidden="true"><use href="#right"/></svg></a></div></dialog>
 
+<!-- proba osvezavanja -->
 <script>
 (function () {
   'use strict';
@@ -798,5 +799,8 @@ main > .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-
   all('.tile,.bag,.duo,.say1,.itw', function (el) { lo.observe(el); });
 })();
 </script>
+<script>/* uzivo: dc9bfe382e */(function(){var v='dc9bfe382e',radi=false;setInterval(function(){if(document.hidden||radi)return;radi=true;
+fetch('verzija.txt?'+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():v}).then(function(t){t=t.trim();if(!t||t===v)return;
+return fetch(location.pathname,{cache:'reload'}).then(function(r){return r.text()}).then(function(h){if(h.indexOf('uzivo: '+t)>-1)location.reload()})}).catch(function(){}).then(function(){radi=false})},8000)})()</script>
 </body>
 </html>
