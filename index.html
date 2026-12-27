@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ecommedia: prodajni sistem za e-commerce</title>
-<meta name="description" content="Tvoja reklama i prodavnica imaju preglede, ali ne i prodaju? Gradimo ceo prodajni sistem: proizvod, ponuda, prodavnica, kreative, oglasi i email.">
+<meta name="description" content="Tvoja reklama i prodavnica ima preglede ali ne i prodaju? Gradimo ceo prodajni sistem: proizvod, ponuda, prodavnica, kreative, oglasi i email.">
 <meta name="theme-color" content="#ffffff">
 <meta name="color-scheme" content="light">
 <meta name="format-detection" content="telephone=no">
 <meta property="og:type" content="website"><meta property="og:locale" content="sr_RS"><meta property="og:site_name" content="ecommedia">
 <meta property="og:url" content="https://slavkosipka.github.io/ecommedia1/">
-<meta property="og:title" content="Tvoja reklama i prodavnica imaju preglede, ali ne i prodaju?">
+<meta property="og:title" content="Tvoja reklama i prodavnica ima preglede ali ne i prodaju?">
 <meta property="og:description" content="Gradimo ceo prodajni sistem zajedno sa tobom.">
 <meta property="og:image" content="https://slavkosipka.github.io/ecommedia1/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -33,7 +33,7 @@ h1,h2,h3,p,ol,ul,dl,dd{margin:0}ol,ul{padding:0;list-style:none}em,i{font-style:
 main{overflow-x:clip}
 main > section{padding-top:var(--sek)}
 h1,h2{font-weight:700;letter-spacing:-.035em;line-height:1.06;text-wrap:balance}p,li{text-wrap:pretty}
-h1{font-size:clamp(35px,11vw,76px)}
+h1{font-size:clamp(35px,11.8vw,76px);letter-spacing:-.04em;line-height:1.1}
 h1 span{display:block}
 h2{font-size:var(--h2)}
 /* potpis: crta ispod reči. Lila raste, crvena stoji ravno kao prodaja na grafikonu */
@@ -64,13 +64,19 @@ h2{font-size:var(--h2)}
 /* hero */
 main > .hero{position:relative;isolation:isolate;padding-top:44px;padding-bottom:48px}
 /* sunce i kesa: posete kruže, kesa je prazna dok se sistem ne uključi */
-.bag{position:absolute;z-index:-1;right:-26px;top:calc(50px + 34vw);width:clamp(136px,46vw,182px);pointer-events:none}
+.bag{position:absolute;z-index:-1;right:-26px;top:calc(52px + 42.5vw);width:clamp(136px,43vw,182px);pointer-events:none}
 .bag::before{content:"";position:absolute;z-index:-1;left:-6%;top:3%;width:124%;aspect-ratio:1;border-radius:50%;background:var(--sun)}
 .bag svg{display:block;width:80%;height:auto;margin-left:2%;overflow:visible}
 .bag svg *{transform-box:fill-box;transform-origin:50% 50%}
+.k1{transform:translate(199px,9px)}
 .bx{opacity:0;transform:translateY(-120px);transition:transform .55s var(--w,0s) cubic-bezier(.3,1.3,.5,1),opacity .15s var(--w,0s)}.on .bx{opacity:1;transform:none}
-.bdg circle{fill:var(--red);transition:fill .3s}.on .bdg circle{fill:var(--ink)}.hero .lead{color:var(--ink);margin-top:24px;max-width:9.5em}.hero .v{display:inline;background-image:linear-gradient(var(--red),var(--red));background-size:100% .09em;background-position:0 97%}
-.hero .btn{margin-top:28px;width:100%}
+.bdg circle{fill:var(--red);transition:fill .3s}.on .bdg circle{fill:var(--ink)}.hero .lead{color:var(--ink);margin-top:40px;max-width:9.5em}
+/* crte ispod reči prate grafikon: pregledi rastu, prodaja stoji ravno dok se sistem ne uključi */
+.hero h1{position:relative;isolation:isolate;text-wrap:nowrap}
+.cr{position:relative;display:inline-block}.cr svg{position:absolute;z-index:-1;left:-1%;bottom:-.1em;width:102%;height:.3em;transform-origin:0 50%;overflow:visible;fill:none;stroke-linecap:round}
+.cr path{stroke-width:.1em;vector-effect:non-scaling-stroke;transition:opacity .5s}.cr--g{stroke:var(--vis)}.cr--r{stroke:var(--red)}.cr--p{stroke:var(--v);opacity:0}.on .cr--r{opacity:0}.on .cr--p{opacity:1}
+
+.hero .btn{margin-top:44px;width:100%}
 .demo{position:relative;margin-top:36px;padding:22px 20px 16px;border-radius:28px;background:var(--soft)}
 .demo__k{display:flex;gap:20px;font-weight:600;font-size:var(--t1)}
 .demo__k span{display:flex;align-items:center;gap:8px}
@@ -253,7 +259,7 @@ main > .stats{display:flex;gap:40px;padding-top:40px}
 [data-boje=stare]{--ink:#2B0A5C;--mut:#5F5177;--v:#2B0A5C;--vd:#43188A;--mid:#9474E0;--lil:#C8B2F8;--tint:#C8B2F8;--soft:#F6F3FD;--soft2:#ECE5FC;--line:#E6DFF5;--vis:#C8B2F8;--cold:#C8B2F8;--warm:#F7A78F;--hot:#FA6A50;--df:#9474E0;--dfd:#7353C4;--dfi:#C8B2F8;--sun:#DFD2FD;--sea:#2B0A5C;--sea2:#5A2BA6;--act:#B69AF3}
 [data-boje=stare] .top{background:var(--lil)}[data-boje=stare] .road{background:#AE93EC}[data-boje=stare] .coin{box-shadow:0 0 0 3px var(--lil)}
 [data-boje=stare] .hero::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;margin-left:-50vw;background:var(--lil)}
-[data-boje=stare] .demo{background:#fff}[data-boje=stare] .sw{background:var(--soft2)}[data-boje=stare] .sw i{background:#A796CC}[data-boje=stare] .sw[aria-checked=true] i{background:var(--v)}
+[data-boje=stare] .cr--g{stroke:#fff}[data-boje=stare] .demo{background:#fff}[data-boje=stare] .sw{background:var(--soft2)}[data-boje=stare] .sw i{background:#A796CC}[data-boje=stare] .sw[aria-checked=true] i{background:var(--v)}
 [data-boje=stare] .skin i{background:linear-gradient(90deg,#45149C 50%,#FFC93C 0)}
 
 @media (min-width:760px) and (max-width:980px){.nav{display:none!important}}
@@ -262,7 +268,7 @@ main > .stats{display:flex;gap:40px;padding-top:40px}
   .lead{font-size:21px}
   .nav{display:flex}.top .btn--s{display:inline-flex}.top__in{height:76px}
   .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}main > .hero{padding-block:72px 88px}
-  h1{font-size:clamp(42px,5vw,64px)}.br{display:none}.hero .lead{max-width:none}.aud{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;align-items:start}.aud__t{position:sticky;top:130px}.heat{margin-top:0}.hero .btn,.cta .btn{width:auto}.demo{margin:0;padding:30px 30px 24px}.bag{right:-20px;top:-2px;width:250px}.c3{translate:-20px -84px}.demo{margin-top:76px}main > .hero{padding-top:150px}[data-boje=stare] main > .hero{padding-top:72px}[data-boje=stare] .demo{margin-top:0}
+  h1{font-size:clamp(42px,5vw,64px)}.br{display:none}.hero .lead{max-width:none;margin-top:32px}.aud{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;align-items:start}.aud__t{position:sticky;top:130px}.heat{margin-top:0}.hero .btn,.cta .btn{width:auto}.hero .btn{margin-top:32px}.demo{margin:0;padding:30px 30px 24px}.bag{right:-20px;top:-2px;width:250px}.k1{transform:none}.c3{translate:-20px -84px}.demo{margin-top:76px}main > .hero{padding-top:150px}[data-boje=stare] main > .hero{padding-top:72px}[data-boje=stare] .demo{margin-top:0}
   main > .stats{padding-top:88px;gap:32px}.stats span{font-size:18px}
   .lit{max-width:960px}
   .calc{grid-template-columns:1fr 1fr;gap:64px;align-items:center}.res{padding:36px}
@@ -287,7 +293,7 @@ main > .stats{display:flex;gap:40px;padding-top:40px}
 .r{opacity:0}.r.in{opacity:1;animation:up .65s var(--d,0s) var(--e) both}
 .tile.r.in,.chat p.r.in{animation:pop .5s var(--d,0s) var(--e) both}
 .js .hero h1 span,.js .hero .lead,.js .hero .btn,.js .demo{animation:up .7s var(--e) both}
-.js .hero h1 span + span{animation-delay:.12s}.js .hero .lead{animation-delay:.22s}.js .hero .btn{animation:up .7s .3s var(--e) backwards}.js .demo{animation-delay:.4s}
+.js .hero h1 span:nth-child(2){animation-delay:.06s}.js .hero h1 span:nth-child(3){animation-delay:.12s}.js .hero h1 span:nth-child(4){animation-delay:.18s}.js .cr svg{animation:gx .6s .75s var(--e) both}.js .hero .lead{animation-delay:.22s}.js .hero .btn{animation:up .7s .3s var(--e) backwards}.js .demo{animation-delay:.4s}
 .js .g-v{animation:draw 1.4s .7s var(--e) both}.js .g-0{animation:draw 1.4s 1s var(--e) both}
 .steps li.in::before{animation:pop .5s var(--d,0s) both}.js .steps li.in::after{animation:gy .5s .3s both}
 .it.in .ty{animation:fi .2s var(--d,0s) both,fo .2s calc(var(--d,0s) + 1.5s) forwards;opacity:1}.it.in .tx{animation:fi .3s calc(var(--d,0s) + 1.6s) both}
@@ -366,7 +372,7 @@ main > .stats{display:flex;gap:40px;padding-top:40px}
 
 <section class="hero wrap" id="hero" aria-labelledby="h-hero">
   <div class="hero__t">
-    <h1 id="h-hero"><span>Tvoja reklama i prodavnica imaju preglede,</span> <span class="v">ali ne i <br class="br">prodaju?</span></h1>
+    <h1 id="h-hero"><span>Tvoja reklama</span> <span>i prodavnica</span> <span>ima <i class="cr">preglede<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path class="cr--g" d="M2 17C62 17 108 14 198 6"/></svg></i></span> <span>ali ne i <i class="cr">prodaju?<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path class="cr--r" d="M2 11C54 9 122 12.5 198 10"/><path class="cr--p" d="M2 17C62 17 108 14 198 6"/></svg></i></span></h1>
     <p class="lead">Gradimo ceo prodajni sistem zajedno sa tobom.</p>
     <a class="btn" id="cta-hero" href="#kontakt" data-cta="hero">Zatraži analizu biznisa <svg aria-hidden="true"><use href="#right"/></svg></a>
   </div>
@@ -390,7 +396,7 @@ main > .stats{display:flex;gap:40px;padding-top:40px}
       <svg x="58" y="130" width="84" height="74" viewBox="0 0 100 88.04" fill="#fff"><use href="#mark"/></svg>
       <g class="bdg"><circle cx="176" cy="100" r="25" stroke="#fff" stroke-width="5"/><text id="bdg" x="176" y="110" text-anchor="middle" font-size="28" font-weight="750" fill="#fff">0</text></g></g>
       <g fill="var(--ink)" stroke="#fff" stroke-width="3" stroke-linejoin="round">
-        <path class="cu c1" style="--x:14px;--y:10px" d="M-48 22l30 11-13 6-6 13z"/>
+        <g class="k1"><path class="cu c1" style="--x:14px;--y:10px" d="M-48 22l30 11-13 6-6 13z"/></g>
         
         <path class="cu c3" style="--x:10px;--y:-12px;--w:-3s" d="M-52 176l28-14-8 30-7-12z"/>
       </g>
@@ -804,7 +810,7 @@ main > .stats{display:flex;gap:40px;padding-top:40px}
   all('.tile,.bag,.duo,.say1,.itw', function (el) { lo.observe(el); });
 })();
 </script>
-<script>/* uzivo: 89fb0f16fb */(function(){var v='89fb0f16fb',radi=false;setInterval(function(){if(document.hidden||radi)return;radi=true;
+<script>/* uzivo: 096a3e5493 */(function(){var v='096a3e5493',radi=false;setInterval(function(){if(document.hidden||radi)return;radi=true;
 fetch('verzija.txt?'+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():v}).then(function(t){t=t.trim();if(!t||t===v)return;
 return fetch(location.pathname,{cache:'reload'}).then(function(r){return r.text()}).then(function(h){if(h.indexOf('uzivo: '+t)>-1)location.reload()})}).catch(function(){}).then(function(){radi=false})},8000)})()</script>
 </body>
