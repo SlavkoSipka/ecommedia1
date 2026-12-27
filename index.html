@@ -92,12 +92,13 @@ main > .hero{position:relative;isolation:isolate;padding-top:44px;padding-bottom
 .sw[aria-checked=true] i{background:var(--v)}.sw[aria-checked=true] i::after{transform:translateX(22px)}
 
 /* brojke */
+main > .say{padding-top:48px}
 main > .stats{display:flex;gap:40px;padding-top:40px}
 .stats b{display:block;font-weight:700;font-size:clamp(34px,10vw,60px);letter-spacing:-.04em;line-height:1}
 .stats span{display:block;margin-top:6px;color:var(--mut);font-size:var(--t1);line-height:1.3}
 
 /* tekst koji se pali dok skroluješ */
-.lit{font-size:clamp(33px,10.8vw,72px);line-height:1.08;text-wrap:balance}
+.lit{font-size:clamp(33px,9.2vw,64px);line-height:1.12;text-wrap:wrap}
 .lit em{background:linear-gradient(var(--lil),var(--lil)) 0 92%/100% .3em no-repeat}
 .lit .w{opacity:.16;transition:opacity .25s}.lit .w.y{opacity:1}
 
@@ -424,13 +425,13 @@ main > .stats{display:flex;gap:40px;padding-top:40px}
   </div>
 </section>
 
+<section class="wrap say" aria-label="Šta nudimo">
+  <h2 class="lit">Šta sve nudimo? <em>Ništa.</em> Ne nudimo usluge. Sagledavamo tvoj biznis od nule i pravimo prodaju.</h2>
+</section>
+
 <section class="wrap stats" aria-label="Iskustvo">
   <p><b data-n>7+</b><span>godina u e‑commerceu</span></p>
   <p><b data-n>150+</b><span>biznisa</span></p>
-</section>
-
-<section class="wrap say" aria-label="Šta nudimo">
-  <h2 class="lit">Šta sve nudimo? <br><em>Ništa.</em> <br>Pravimo prodaju.</h2>
 </section>
 
 <section class="wrap" id="racunica" aria-labelledby="h-calc">
@@ -810,7 +811,7 @@ main > .stats{display:flex;gap:40px;padding-top:40px}
   all('.tile,.bag,.duo,.say1,.itw', function (el) { lo.observe(el); });
 })();
 </script>
-<script>/* uzivo: 096a3e5493 */(function(){var v='096a3e5493',radi=false;setInterval(function(){if(document.hidden||radi)return;radi=true;
+<script>/* uzivo: 8509b82050 */(function(){var v='8509b82050',radi=false;setInterval(function(){if(document.hidden||radi)return;radi=true;
 fetch('verzija.txt?'+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():v}).then(function(t){t=t.trim();if(!t||t===v)return;
 return fetch(location.pathname,{cache:'reload'}).then(function(r){return r.text()}).then(function(h){if(h.indexOf('uzivo: '+t)>-1)location.reload()})}).catch(function(){}).then(function(){radi=false})},8000)})()</script>
 </body>
