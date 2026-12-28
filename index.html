@@ -93,14 +93,19 @@ h1 span{display:block}h1 b{font-weight:inherit;color:var(--v)}h1 .hl{margin-top:
 .demo__n{margin-top:10px;text-align:center;font-size:13px;color:var(--mut)}
 
 /* tekst koji se pali dok skroluješ */
-main > .say{padding-top:72px}
 .lit{font-size:clamp(33px,9.2vw,64px);line-height:1.12;text-wrap:wrap}
 .lit em{display:block;width:fit-content;margin:.1em 0 .2em -.03em;padding:0 .14em .06em .12em;border-radius:.2em;background:var(--v);color:#fff;font-size:clamp(70px,22vw,136px);line-height:1.04;letter-spacing:-.04em}
 .lit b{font-weight:inherit;color:var(--v)}
 .lit .w{opacity:.16;transition:opacity .25s}.lit .w.y,.lit em .w{opacity:1}
 
+/* strelica vezuje „Ništa…“ sa onim što možemo da uradimo */
+.veza{position:relative;display:block;width:52px;height:112px;margin:26px 0 -26px}
+.veza i{position:absolute;left:24px;top:0;bottom:40px;width:4px;border-radius:2px;background:var(--v);transform-origin:50% 0}
+.veza svg{position:absolute;left:0;bottom:0;width:52px;height:52px;padding:15px;border-radius:50%;background:var(--v);color:#fff;rotate:90deg}
+main > #sistem{margin-top:0}
+
 /* brojke */
-main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36px}
+main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:48px}
 .stats p{padding:20px 16px 18px 18px;border-radius:24px;background:#fff;box-shadow:var(--sen),inset 0 0 0 1px var(--line)}
 .stats b{display:block;font-weight:700;font-size:clamp(40px,12.4vw,64px);letter-spacing:-.045em;line-height:1;color:var(--v)}
 .stats span{display:block;margin-top:10px;font-size:var(--t1);line-height:1.35;color:var(--mut)}
@@ -140,6 +145,14 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
 .tile button::after{content:"";position:absolute;inset:0;border-radius:24px}
 .tile button:focus-visible{outline:none}.tile button:focus-visible::after{outline:3px solid var(--v);outline-offset:-3px}
 .more{display:none}
+/* iskustvo: video je ono što se vidi, a ceo posao je ispod površine */
+.prak{margin-top:12px;overflow:hidden;border-radius:28px;background:linear-gradient(#fff,#DCE9FF 114px,#1F70EF 114px,#0D4FC2);color:#fff;box-shadow:var(--sen)}
+.prak__v{position:relative;height:116px}
+.prak__k{position:absolute;left:22px;bottom:36px;display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:600;font-size:var(--t1)}.prak__k svg{width:44px;height:44px}
+.prak__m{position:absolute;left:0;bottom:-1px;width:1280px;height:40px}
+.prak__t{position:relative;margin-top:-8px;padding:30px 22px 28px;background:linear-gradient(#1F70EF,#0D4FC2)}
+.prak__b{font-weight:700;font-size:clamp(25px,7vw,40px);line-height:1.16;letter-spacing:-.03em;text-wrap:balance}
+.prak__b + p{margin-top:16px;font-size:var(--t2);color:#EAF2FF}
 
 /* publika: temperatura raste od hladne ka vrućoj */
 .heat{margin-top:var(--ispod)}
@@ -277,6 +290,8 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
   .lit{max-width:960px}
   .calc{grid-template-columns:1fr 1fr;gap:64px;align-items:center}.res{padding:44px 36px 32px}
   .grid{grid-template-columns:repeat(4,1fr);gap:16px}.tile{grid-template-columns:1fr;align-content:start;gap:18px;padding:12px 12px 24px}.tile > svg{width:100%;height:150px}.tile__t{padding-inline:10px}.tile h3{font-size:19px}
+  .prak{margin-top:20px}.prak__t{padding:42px 40px 44px;display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:end}.prak__b + p{margin:0;font-size:19px}.prak__k{left:40px}
+  .veza{height:150px}
   .duo{height:440px}.duo__s,.duo__e{padding-top:30px}.duo__b{min-height:0;font-size:22px;padding:14px 22px}.rek{margin-top:26px;font-size:16px;padding:10px 20px 12px}.rek b{font-size:28px}.duo__z{bottom:22px}.duo__z svg{width:300px}
   .vs__h{font-size:32px}.vs__h span{padding-left:32px}.duo__r button span{padding:18px 32px;font-size:20px}.biram{width:auto}
   .ne{display:grid;grid-template-columns:1fr 1.15fr;gap:0 72px;align-items:start}.ne__l{margin:0;grid-row:1/3;grid-column:2}.ne__p{margin-top:44px;max-width:440px}
@@ -303,6 +318,8 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
 .js .hero h1 span:nth-child(2){animation-delay:.07s}.js .hero h1 span:nth-child(3){animation-delay:.14s}.js .hero h1 span:nth-child(4){animation:none}.js .hero h1 .hl{animation:pecat .45s .55s var(--e) both}.js .hero .lead{animation-delay:.25s}.js #cta-hero{animation:up .7s .32s var(--e) backwards}.js .demo{animation-delay:.42s}
 .js .g-v{animation:draw 1.4s .7s var(--e) both}.js .g-0{animation:draw 1.4s 1s var(--e) both}
 .r h2 .hl,.r.in > .hl{animation:none}h2.r .hl{opacity:0}h2.r.in .hl,.ne__t.in .hl,.cta__t.in .hl{opacity:1;animation:pecat .45s .35s var(--e) both}
+.veza.r.in{animation:none}.veza.in i{animation:gy .6s var(--e) both}.veza.in svg{animation:pop .45s .4s var(--e) both}
+.live .prak__k{animation:pliva 2.6s ease-in-out infinite alternate}
 .it .ty{opacity:0}.in .it .ty{animation:fi .2s var(--d,0s) both,fo .2s calc(var(--d,0s) + 1.5s) forwards;opacity:1}.in .it .tx{animation:fi .3s calc(var(--d,0s) + 1.6s) both}
 .in .it .ty i{animation:nod .7s infinite alternate}.in .it .ty i:nth-child(2){animation-delay:.15s}.in .it .ty i:nth-child(3){animation-delay:.3s}@keyframes nod{to{transform:translateY(-4px)}}
 .js .ne__i .crta{stroke-dashoffset:1.05}.js .ne__i.in .crta{animation:draw .45s calc(var(--d,0s) + .45s) var(--e) forwards}
@@ -354,7 +371,7 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
 <header class="top" id="vrh">
   <div class="wrap top__in">
     <a class="brand" href="#vrh" aria-label="ecommedia, na vrh strane"><svg viewBox="0 0 720 132" aria-hidden="true"><use href="#lockup"/></svg></a>
-    <nav class="nav" aria-label="Glavni meni"><a href="#racunica">Računica</a><a href="#sistem">Šta radimo</a><a href="#publika">Publika</a><a href="#rad">Kako radimo</a><a href="#pitanja">Pitanja</a></nav>
+    <nav class="nav" aria-label="Glavni meni"><a href="#racunica">Računica</a><a href="#roas">ROAS</a><a href="#sistem">Šta radimo</a><a href="#publika">Publika</a><a href="#rad">Kako radimo</a><a href="#pitanja">Pitanja</a></nav>
     <a class="btn btn--s" href="#kontakt" data-cta="vrh">Analiza</a>
   </div>
   <div class="road" aria-hidden="true"><i id="road"></i><span class="coin" id="coin"><svg viewBox="0 0 100 88.04"><use href="#mark"/></svg></span></div>
@@ -392,10 +409,6 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
   </div>
 </section>
 
-<section class="wrap say" aria-label="Šta nudimo">
-  <h2 class="lit">Šta sve nudimo? <em>Ništa…</em> dok ne sagledamo tvoj biznis i vidimo <b>šta mu je zaista potrebno.</b></h2>
-</section>
-
 <section class="wrap stats" aria-label="Iskustvo">
   <p><b data-n>7+</b><span>godina u e‑commerce marketingu</span></p>
   <p><b data-n>150+</b><span>biznisa sa kojima smo sarađivali</span></p>
@@ -407,7 +420,7 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
       <h2 id="h-calc">Da li je ROAS 3x dobar?</h2>
       <p class="lead">Zavisi od marže. Pomeri klizač.</p>
       <div class="calc__l"><label for="marza">Marža pre reklama</label><output id="marza-val" for="marza">25%</output></div>
-      <input class="rng" id="marza" type="range" min="15" max="80" step="1" value="25" aria-valuetext="25%">
+      <input class="rng" id="marza" type="range" min="15" max="100" step="1" value="25" aria-valuetext="25%">
     </div>
     <div class="res plavo" id="res" data-state="minus">
       <div class="rac">
@@ -420,8 +433,35 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
   </div>
 </section>
 
+<section class="pun pun--s" id="roas" aria-labelledby="h-roas"><div class="wrap">
+  <h2 id="h-roas">Koliki ROAS da očekuješ?</h2>
+  <p class="lead">U našoj saradnji gađamo 4–5x. To je realna priča.</p>
+  <div class="roas mir" id="merac">
+    <div class="mer" aria-hidden="true">
+      <svg viewBox="0 0 320 214" fill="none" stroke-width="30"><path stroke="#D3E3FD" d="M38.0 172.0A122 122 0 0 1 93.6 69.7"/><path stroke="#1565EA" stroke-width="36" d="M100.9 65.3A122 122 0 0 1 219.1 65.3"/><path stroke="#D3E3FD" d="M226.4 69.7A122 122 0 0 1 282.0 172.0"/></svg>
+      <b class="mer__a">2,5x</b><b class="mer__b">4–5x</b><b class="mer__c">10x+</b>
+      <div class="mer__k" id="kazaljka"><svg viewBox="0 0 320 214"><path d="M154.5 172L158.4 82a1.6 1.6 0 0 1 3.2 0L165.5 172Z" fill="#0B1730"/></svg></div>
+      <svg class="mer__e" viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#0B1730"/><svg x="10" y="11.4" width="24" height="21.2" fill="#fff"><use href="#mark"/></svg></svg>
+    </div>
+    <ul class="mer__l">
+      <li><button type="button" data-u="0" aria-pressed="true"><b>4–5x</b><span><strong>Ovo gađamo.</strong> Na 1 € reklame dođe <span class="nb">4–5 €</span> prodaje.</span></button></li>
+      <li><button type="button" data-u="59" aria-pressed="false"><b>10x+</b><span><strong>Moguće je.</strong> Imamo i takve klijente, ali to nije pravilo.</span></button></li>
+      <li><button type="button" data-u="-59" aria-pressed="false"><b>2,5x</b><span><strong>Ispod 3x je ređe, ali se desi.</strong> To su situacije kad rešenje ne nađemo iz prve, pa nam treba malo više vremena.</span></button></li>
+    </ul>
+  </div>
+  <div class="uti">
+    <div class="uti__a"><h3>Ne zavisi uvek od nas.</h3><p>Na ROAS utiču i:</p><ul><li>tržište</li><li>ciljna grupa</li><li>zasićenost publike</li><li>proizvod</li><li>cena proizvoda</li><li>konkurencija</li></ul></div>
+    <div class="uti__b plavo"><h3>Zato prvo popričamo.</h3><p>Zajedno vidimo da li ti se isplati. Ako da, krećemo. Ako ne, nismo jedno za drugo.</p></div>
+  </div>
+</div></section>
+
+<section class="wrap say" aria-label="Šta nudimo">
+  <h2 class="lit">Šta sve nudimo? <em>Ništa…</em> dok ne sagledamo tvoj biznis i vidimo <b>šta mu je zaista potrebno.</b></h2>
+  <span class="veza" aria-hidden="true"><i></i><svg viewBox="0 0 20 20"><use href="#right"/></svg></span>
+</section>
+
 <section class="pun pun--s" id="sistem" aria-labelledby="h-sistem"><div class="wrap">
-  <h2 id="h-sistem">Šta sve radimo za <span class="hl">tvoj biznis</span></h2>
+  <h2 id="h-sistem">Ali evo šta sve možemo da uradimo za <span class="hl">tvoj biznis</span></h2>
   <p class="lead">Dodirni za detalje.</p>
   <div class="grid" id="grid">
     <article class="tile" data-t="Tražimo winner proizvod"><svg viewBox="0 0 152 108" aria-hidden="true"><g fill="var(--lil)"><rect x="22" y="58" width="24" height="24" rx="7"/><rect x="50" y="58" width="24" height="24" rx="7"/><rect x="106" y="58" width="24" height="24" rx="7"/></g><g class="a" style="--n:win;--w:0s;--t:4s"><rect x="78" y="58" width="24" height="24" rx="7" fill="var(--v)"/><path d="M84.500 70l4 4 7-7.500" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg><div class="tile__t"><h3><button type="button" aria-haspopup="dialog">Tražimo winner proizvod</button></h3><p>Analiza tržišta, pa test 5–6 proizvoda.</p></div><div class="more"><p>Analiziramo ponudu, tržište i konkurenciju, pa testiramo okvirno 5–6 proizvoda.</p><ul><li>potražnja i trendovi</li><li>nabavna i prodajna cena</li><li>marža</li><li>konkurencija</li><li>ROAS i cena kupca</li><li>konverzija</li><li>ponovljene kupovine</li></ul></div></article>
@@ -432,6 +472,14 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
     <article class="tile" data-t="Vodimo oglašavanje"><svg viewBox="0 0 152 108" aria-hidden="true"><rect x="28" y="64" width="19" height="20" rx="6" fill="var(--lil)" class="a" style="--n:rise;--w:0.0s;transform-origin:50% 100%"/><rect x="53" y="52" width="19" height="32" rx="6" fill="var(--lil)" class="a" style="--n:rise;--w:0.12s;transform-origin:50% 100%"/><rect x="78" y="40" width="19" height="44" rx="6" fill="var(--lil)" class="a" style="--n:rise;--w:0.24s;transform-origin:50% 100%"/><rect x="103" y="22" width="19" height="62" rx="6" fill="var(--v)" class="a" style="--n:rise;--w:0.36s;transform-origin:50% 100%"/></svg><div class="tile__t"><h3><button type="button" aria-haspopup="dialog">Vodimo oglašavanje</button></h3><p>Meta, a kad ima smisla i Google.</p></div><div class="more"><p>Vodimo Meta kampanje, a kad ima smisla i Google Ads i retargeting. Gledamo profit i cenu kupca, ne samo klikove.</p></div></article>
     <article class="tile" data-t="Vodimo email marketing i automatizacije"><svg viewBox="0 0 152 108" aria-hidden="true"><g class="a" style="--n:mail;--w:0s;--t:4s"><rect x="38" y="32" width="76" height="52" rx="12" fill="var(--v)"/><path d="M48 45l28 20 28-20" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><circle cx="113" cy="32" r="10" fill="var(--lil)" stroke="var(--soft)" stroke-width="4" class="a" style="--n:show;--w:0.4s;--t:4s"/></svg><div class="tile__t"><h3><button type="button" aria-haspopup="dialog">Vodimo email marketing i automatizacije</button></h3><p>Da se kupac vrati i bez nove reklame.</p></div><div class="more"><p>Kanale uvodimo etapno, kad osnovna prodaja radi.</p><ul><li>welcome flow</li><li>abandoned cart</li><li>post-purchase</li><li>win-back</li><li>influencer i UGC marketing</li></ul></div></article>
     <article class="tile" data-t="Uređujemo CRM i sisteme unutar firme"><svg viewBox="0 0 152 108" aria-hidden="true"><rect x="28" y="20" width="96" height="18" rx="7" fill="#fff"/><rect x="36" y="26.5" width="44" height="5" rx="2.500" fill="var(--lil)"/><circle cx="112" cy="29" r="6" fill="var(--v)" class="a" style="--n:show;--w:0.0s"/><rect x="28" y="44" width="96" height="18" rx="7" fill="#fff"/><rect x="36" y="50.5" width="35" height="5" rx="2.500" fill="var(--lil)"/><circle cx="112" cy="53" r="6" fill="var(--v)" class="a" style="--n:show;--w:0.3s"/><rect x="28" y="68" width="96" height="18" rx="7" fill="#fff"/><rect x="36" y="74.5" width="26" height="5" rx="2.500" fill="var(--lil)"/><circle cx="112" cy="77" r="6" fill="var(--v)" class="a" style="--n:show;--w:0.6s"/></svg><div class="tile__t"><h3><button type="button" aria-haspopup="dialog">Uređujemo CRM i sisteme unutar firme</button></h3><p>Procesi, porudžbine i brojke na jednom mestu.</p></div><div class="more"><p>Automatizujemo obradu porudžbina i procese, da manje radiš ručno i da brojke budu na jednom mestu.</p><ul><li>CRM</li><li>obrada porudžbina</li><li>procesi u firmi</li><li>pregled brojki</li></ul></div></article>
+  </div>
+  <div class="prak">
+    <div class="prak__v" aria-hidden="true">
+      <span class="prak__k"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="13" fill="#1565EA"/><path d="M18 15l12 7-12 7z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>Zanimljiv video</span>
+      <svg class="prak__m" viewBox="0 0 1280 40"><path class="wav wav--b" d="M-80 14q20-12 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0V40H-80z" fill="#8DB8FB"/><path class="wav" d="M-80 24q20-12 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0V40H-80z" fill="#1F70EF"/></svg>
+    </div>
+    <div class="prak__t"><p class="prak__b">Imamo celokupno iskustvo u <span class="nb">e‑commerce</span> biznisu, od onoga što se vidi do procesa u pozadini.</p>
+    <p>Za razliku od agencija koje znaju samo da naprave zanimljiv video, mi sagledamo ceo tvoj biznis model i pomažemo na svakom polju.</p></div>
   </div>
 </div></section>
 
@@ -504,45 +552,11 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
   </ol>
 </section>
 
-<section class="pun pun--s" id="roas" aria-labelledby="h-roas"><div class="wrap">
-  <h2 id="h-roas">Koliki ROAS da očekuješ?</h2>
-  <p class="lead">U našoj saradnji gađamo 4–5x. To je realna priča.</p>
-  <div class="roas mir" id="merac">
-    <div class="mer" aria-hidden="true">
-      <svg viewBox="0 0 320 214" fill="none" stroke-width="30"><path stroke="#D3E3FD" d="M38.0 172.0A122 122 0 0 1 93.6 69.7"/><path stroke="#1565EA" stroke-width="36" d="M100.9 65.3A122 122 0 0 1 219.1 65.3"/><path stroke="#D3E3FD" d="M226.4 69.7A122 122 0 0 1 282.0 172.0"/></svg>
-      <b class="mer__a">2,5x</b><b class="mer__b">4–5x</b><b class="mer__c">10x+</b>
-      <div class="mer__k" id="kazaljka"><svg viewBox="0 0 320 214"><path d="M154.5 172L158.4 82a1.6 1.6 0 0 1 3.2 0L165.5 172Z" fill="#0B1730"/></svg></div>
-      <svg class="mer__e" viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#0B1730"/><svg x="10" y="11.4" width="24" height="21.2" fill="#fff"><use href="#mark"/></svg></svg>
-    </div>
-    <ul class="mer__l">
-      <li><button type="button" data-u="0" aria-pressed="true"><b>4–5x</b><span><strong>Ovo gađamo.</strong> Na 1 € reklame dođe <span class="nb">4–5 €</span> prodaje.</span></button></li>
-      <li><button type="button" data-u="59" aria-pressed="false"><b>10x+</b><span><strong>Moguće je.</strong> Imamo i takve klijente, ali to nije pravilo.</span></button></li>
-      <li><button type="button" data-u="-59" aria-pressed="false"><b>2,5x</b><span><strong>Ispod 3x je ređe, ali se desi.</strong> Tada nam treba malo više vremena da nađemo bolje.</span></button></li>
-    </ul>
-  </div>
-  <div class="uti">
-    <div class="uti__a"><h3>Ne zavisi uvek od nas.</h3><p>Na ROAS utiču i:</p><ul><li>tržište</li><li>ciljna grupa</li><li>zasićenost publike</li><li>proizvod</li><li>cena proizvoda</li><li>konkurencija</li></ul></div>
-    <div class="uti__b plavo"><h3>Zato prvo popričamo.</h3><p>Zajedno vidimo da li ti se isplati. Ako da, krećemo. Ako ne, nismo jedno za drugo.</p></div>
-  </div>
-</div></section>
-
 <section class="wrap" aria-labelledby="h-fit">
   <h2 id="h-fit">Da li je ovo za tebe?</h2>
   <div class="fit">
     <div class="fit__y plavo"><h3><svg aria-hidden="true"><use href="#ok"/></svg>Jeste, ako</h3><ul><li>imaš biznis ili proizvod</li><li>spreman si da otvoriš brojke</li><li>menjaš ono što ne radi</li></ul></div>
     <div class="fit__n"><h3><svg aria-hidden="true"><use href="#no"/></svg>Nije, ako</h3><ul><li>tražiš najjeftinije videe</li><li>nemaš budžet za testiranje</li><li>očekuješ garantovanu zaradu</li></ul></div>
-  </div>
-</section>
-
-<section class="wrap" id="pitanja" aria-labelledby="h-pit">
-  <h2 id="h-pit">Česta pitanja</h2>
-  <div class="faq">
-    <details name="faq"><summary>Već sam radio sa agencijom i nije uspelo.<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Zato krećemo od analize i tražimo gde je zapelo: proizvod, cena, ponuda, prodavnica ili oglasi.</p></details>
-    <details name="faq"><summary>Moram li da uzmem sve usluge?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Obim biramo posle analize, prema tome šta ti koči prodaju.</p></details>
-    <details name="faq"><summary>Vežete li me ugovorom?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Ne krećemo od dugog ugovora. Uslove prve faze dogovaramo pre početka.</p></details>
-    <details name="faq"><summary>Garantujete li rezultat?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Ne. Niko pošteno ne može. Pokazujemo šta testiramo i šta brojke kažu.</p></details>
-    <details name="faq"><summary>Da li je budžet za oglase uključen?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Ne. Odvojen je i planiramo ga unapred.</p></details>
-    <details name="faq"><summary>Tek počinjem. Da li je rano?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Javi se ako imaš proizvod i budžet za testiranje. Ako je rano, reći ćemo ti.</p></details>
   </div>
 </section>
 
@@ -558,6 +572,18 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
       <p class="me">Link prodavnice</p><p class="me">Glavni proizvod</p><p class="me">Okvirna marža</p>
       <div class="itw"><span class="av" aria-hidden="true"><svg viewBox="0 0 260 170"><use href="#sil"/></svg></span><p class="it"><span class="ty" aria-hidden="true"><i></i><i></i><i></i></span><span class="tx">Evo prvih zapažanja.</span></p></div>
     </div>
+  </div>
+</section>
+
+<section class="wrap" id="pitanja" aria-labelledby="h-pit">
+  <h2 id="h-pit">Česta pitanja</h2>
+  <div class="faq">
+    <details name="faq"><summary>Već sam radio sa agencijom i nije uspelo.<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Zato krećemo od analize i tražimo gde je zapelo: proizvod, cena, ponuda, prodavnica ili oglasi.</p></details>
+    <details name="faq"><summary>Moram li da uzmem sve usluge?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Obim biramo posle analize, prema tome šta ti koči prodaju.</p></details>
+    <details name="faq"><summary>Vežete li me ugovorom?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Ne krećemo od dugog ugovora. Uslove prve faze dogovaramo pre početka.</p></details>
+    <details name="faq"><summary>Garantujete li rezultat?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Ne. Niko pošteno ne može. Pokazujemo šta testiramo i šta brojke kažu.</p></details>
+    <details name="faq"><summary>Da li je budžet za oglase uključen?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Ne. Odvojen je i planiramo ga unapred.</p></details>
+    <details name="faq"><summary>Tek počinjem. Da li je rano?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Javi se ako imaš proizvod i budžet za testiranje. Ako je rano, reći ćemo ti.</p></details>
   </div>
 </section>
 </main>
@@ -582,8 +608,8 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
   function render() {
     var m = +rng.value, x = m - 100 / 3, a = Math.abs(x), s = a < 0.5 ? 'nula' : x > 0 ? 'plus' : 'minus';
     $('marza-val').textContent = m + '%'; rng.setAttribute('aria-valuetext', m + '%');
-    rng.style.setProperty('--v2', (m - 15) / 65); res.setAttribute('data-state', s);
-    $('r-tro').textContent = '−' + eur(100 - m);
+    rng.style.setProperty('--v2', (m - 15) / 85); res.setAttribute('data-state', s);
+    $('r-tro').textContent = (m < 100 ? '−' : '') + eur(100 - m);
     $('calc-w').textContent = s === 'nula' ? 'Na nuli si' : s === 'plus' ? 'Ostaje ti' : 'Gubiš';
     $('calc-n').textContent = (s === 'nula' ? '0' : eur(a)) + ' €';
     $('kaze-t').textContent = s === 'nula' ? 'Radiš, a ništa ti ne ostaje.' : s === 'plus' ? 'E, sad prodaja ima smisla.' : 'Ovde plaćaš da bi prodavao.';
@@ -740,17 +766,17 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
       if (el.id === 'heat' && hot < 0) heat(hts.length - 1);
     });
   }, { rootMargin: '0px 0px -5% 0px' });
-  all('main section > h2:not(.lit),main section > .lead,.pun > .wrap > h2,.pun > .wrap > .lead,.aud__t,.stats p,.calc__a,.res,.tile,.vs,.biram,.ne__t,.ne__l li,.ne__p,.steps li,.roas,.uti > div,.fit > div,.heat,.faq details,.cta__t,.chat .me,.itw', function (el) { el.classList.add('r'); ro.observe(el); });
+  all('main section > h2:not(.lit),main section > .lead,.pun > .wrap > h2,.pun > .wrap > .lead,.aud__t,.stats p,.calc__a,.res,.tile,.vs,.biram,.ne__t,.ne__l li,.ne__p,.steps li,.roas,.uti > div,.veza,.prak,.fit > div,.heat,.faq details,.cta__t,.chat .me,.itw', function (el) { el.classList.add('r'); ro.observe(el); });
   var mo = new IntersectionObserver(function (es) {
     if (!es[0].isIntersecting) return;
     mo.disconnect(); mT = [[2, 250], [1, 1250], [0, 2350]].map(function (m) { return setTimeout(function () { kaz(mb[m[0]]); }, m[1]); });
   }, { threshold: 0.8 });
   mo.observe(mer.querySelector('.mer'));
   var lo = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('live', e.isIntersecting); }); });
-  all('.tile,.emb,.duo,.roas', function (el) { lo.observe(el); });
+  all('.tile,.emb,.duo,.roas,.prak', function (el) { lo.observe(el); });
 })();
 </script>
-<script>/* uzivo: 5b9769ebbc */(function(){var v='5b9769ebbc',radi=false;setInterval(function(){if(document.hidden||radi)return;radi=true;
+<script>/* uzivo: 220c892e63 */(function(){var v='220c892e63',radi=false;setInterval(function(){if(document.hidden||radi)return;radi=true;
 fetch('verzija.txt?'+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():v}).then(function(t){t=t.trim();if(!t||t===v)return;
 return fetch(location.pathname,{cache:'reload'}).then(function(r){return r.text()}).then(function(h){if(h.indexOf('uzivo: '+t)>-1)location.reload()})}).catch(function(){}).then(function(){radi=false})},8000)})()</script>
 </body>
