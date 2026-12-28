@@ -202,6 +202,21 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
 .steps b{display:block;font-weight:700;font-size:var(--t4);line-height:1.3;letter-spacing:-.02em}
 .steps span{color:var(--mut)}
 
+/* koliki ROAS: merač sa kazaljkom */
+.roas{margin-top:var(--ispod);padding:26px 16px 12px;border-radius:28px;background:#fff;box-shadow:var(--sen)}
+.mer{position:relative;max-width:340px;margin-inline:auto;aspect-ratio:320/214}.mer > svg:first-child{display:block;width:100%;height:100%}
+.mer > b{position:absolute;font-weight:700;font-size:var(--t3);letter-spacing:-.02em;line-height:1}
+.mer__a{left:11.9%;top:86%;translate:-50% 0;color:var(--mut)}.mer__c{left:88.1%;top:86%;translate:-50% 0;color:var(--mut)}.mer > .mer__b{left:50%;top:23.8%;translate:-50% -50%;color:#fff;font-size:22px}
+.mer__k,.mer__k svg{position:absolute;inset:0;width:100%;height:100%;transform-origin:50% 80.37%}.mer__k{transition:transform .95s cubic-bezier(.3,1.35,.5,1)}
+.mer__e{position:absolute;left:50%;top:80.37%;width:44px;height:44px;translate:-50% -50%}
+.mer__l{margin-top:12px}.mer__l button{display:grid;grid-template-columns:60px minmax(0,1fr);align-items:baseline;gap:14px;width:100%;padding:14px 12px;border:0;border-radius:18px;background:none;text-align:left;cursor:pointer;transition:background-color .25s}
+.mer__l b{font-weight:700;font-size:24px;letter-spacing:-.04em;line-height:1.2;white-space:nowrap;transition:color .25s}.mer__l span{font-size:var(--t2);line-height:1.4;color:var(--mut)}.mer__l .nb{white-space:nowrap}.mer__l strong{display:block;font-weight:600;color:var(--ink)}
+.mer__l button[aria-pressed=true]{background:var(--tint)}.mer__l button[aria-pressed=true] b{color:var(--v)}
+.uti{display:grid;gap:12px;margin-top:12px}.uti > div{padding:24px 22px 26px;border-radius:28px}.uti__a{background:#fff;box-shadow:var(--sen)}
+.uti h3{font-weight:700;font-size:23px;line-height:1.2;letter-spacing:-.03em}.uti p{margin-top:8px;color:var(--mut)}.uti__b p{color:#EAF2FF;font-size:var(--t3);line-height:1.45}
+.uti ul{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.uti li{padding:9px 14px;border-radius:12px;background:var(--tint);font-weight:600;font-size:var(--t1);line-height:1.3}
+
+
 /* za koga */
 .fit{display:grid;gap:12px;margin-top:var(--ispod)}
 .fit > div{padding:24px 22px;border-radius:28px}.fit__n{background:#fff;box-shadow:inset 0 0 0 1.5px var(--line)}
@@ -266,6 +281,7 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
   .vs__h{font-size:32px}.vs__h span{padding-left:32px}.duo__r button span{padding:18px 32px;font-size:20px}.biram{width:auto}
   .ne{display:grid;grid-template-columns:1fr 1.15fr;gap:0 72px;align-items:start}.ne__l{margin:0;grid-row:1/3;grid-column:2}.ne__p{margin-top:44px;max-width:440px}
   .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:24px}.steps li{padding:62px 0 0}.steps li::after,.steps b::before{left:52px;right:-16px;top:14px;bottom:auto;width:auto;height:4px}.steps b::before{transform:scaleX(0);transform-origin:0 50%}
+  .roas{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding:40px}.mer{width:100%;max-width:420px}.mer > .mer__b{font-size:26px}.mer__l{margin:0}.uti{grid-template-columns:1.25fr 1fr;gap:20px;margin-top:20px}.uti > div{padding:34px;align-content:center}
   .fit{grid-template-columns:1fr 1fr}.fit > div{padding:34px}
   .faq{max-width:760px}
   .cta{grid-template-columns:1.2fr 1fr;align-items:center;padding:64px}
@@ -319,6 +335,7 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
 @keyframes reel{0%,20%{transform:none}35%,55%{transform:translateX(-46px)}70%,90%{transform:translateX(-92px)}100%{transform:none}}
 @keyframes rise{0%,8%{transform:scaleY(.15)}45%,88%{transform:none}100%{transform:scaleY(.15)}}
 @keyframes mail{0%,10%{transform:translateY(16px);opacity:0}28%,85%{transform:none;opacity:1}100%{transform:translateY(-14px);opacity:0}}
+.js .live.mir .mer__k svg{animation:njisi 3.6s 1s ease-in-out infinite}@keyframes njisi{25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.lit .w,h2.r .hl,.js .nudi .hl{opacity:1}.js .ne__i .crta{stroke-dashoffset:0}}
 </style>
 </head>
@@ -487,6 +504,28 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
   </ol>
 </section>
 
+<section class="pun pun--s" id="roas" aria-labelledby="h-roas"><div class="wrap">
+  <h2 id="h-roas">Koliki ROAS da očekuješ?</h2>
+  <p class="lead">U našoj saradnji gađamo 4–5x. To je realna priča.</p>
+  <div class="roas mir" id="merac">
+    <div class="mer" aria-hidden="true">
+      <svg viewBox="0 0 320 214" fill="none" stroke-width="30"><path stroke="#D3E3FD" d="M38.0 172.0A122 122 0 0 1 93.6 69.7"/><path stroke="#1565EA" stroke-width="36" d="M100.9 65.3A122 122 0 0 1 219.1 65.3"/><path stroke="#D3E3FD" d="M226.4 69.7A122 122 0 0 1 282.0 172.0"/></svg>
+      <b class="mer__a">2,5x</b><b class="mer__b">4–5x</b><b class="mer__c">10x+</b>
+      <div class="mer__k" id="kazaljka"><svg viewBox="0 0 320 214"><path d="M154.5 172L158.4 82a1.6 1.6 0 0 1 3.2 0L165.5 172Z" fill="#0B1730"/></svg></div>
+      <svg class="mer__e" viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#0B1730"/><svg x="10" y="11.4" width="24" height="21.2" fill="#fff"><use href="#mark"/></svg></svg>
+    </div>
+    <ul class="mer__l">
+      <li><button type="button" data-u="0" aria-pressed="true"><b>4–5x</b><span><strong>Ovo gađamo.</strong> Na 1 € reklame dođe <span class="nb">4–5 €</span> prodaje.</span></button></li>
+      <li><button type="button" data-u="59" aria-pressed="false"><b>10x+</b><span><strong>Moguće je.</strong> Imamo i takve klijente, ali to nije pravilo.</span></button></li>
+      <li><button type="button" data-u="-59" aria-pressed="false"><b>2,5x</b><span><strong>Ispod 3x je ređe, ali se desi.</strong> Tada nam treba malo više vremena da nađemo bolje.</span></button></li>
+    </ul>
+  </div>
+  <div class="uti">
+    <div class="uti__a"><h3>Ne zavisi uvek od nas.</h3><p>Na ROAS utiču i:</p><ul><li>tržište</li><li>ciljna grupa</li><li>zasićenost publike</li><li>proizvod</li><li>cena proizvoda</li><li>konkurencija</li></ul></div>
+    <div class="uti__b plavo"><h3>Zato prvo popričamo.</h3><p>Zajedno vidimo da li ti se isplati. Ako da, krećemo. Ako ne, nismo jedno za drugo.</p></div>
+  </div>
+</div></section>
+
 <section class="wrap" aria-labelledby="h-fit">
   <h2 id="h-fit">Da li je ovo za tebe?</h2>
   <div class="fit">
@@ -590,9 +629,9 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
 
   /* ajkula i delfin: svaki red tabele je kratka scena, na kraju ajkula ode, a delfin iskoči u luku */
   var duo = $('duo'), dr = [].slice.call(d.querySelectorAll('#duo-r button')), dT, dAuto = true, dSee = false, dK = 0, moved = 0, dW, brz = 0, bY = 0;
-  var line = [['', ''], ['Potpiši ovde. Odmah!', 'Čekaj da prvo vidim tvoj biznis.'], ['Marža? Šta je to?', 'Kolika ti je marža?'], ['10x za nedelju dana!', 'Realno? Prvo testiramo.'], ['ROAS 5x! Bravo mi!', 'A koliko je tebi ostalo?'], ['', 'Hajde da vidimo tvoje brojke.']];
+  var line = [['', ''], ['Potpiši ovde. Odmah!', 'Čekaj da prvo vidim tvoj biznis.'], ['Marža? Šta je to?', 'Kolika ti je marža?'], ['10x za nedelju dana!', 'Realno? Prvo testiramo.'], ['ROAS 8x! Bravo mi!', 'A koliko je tebi ostalo?'], ['', 'Hajde da vidimo tvoje brojke.']];
   /* kartica ispod oblačića: naslov, vrednost, i 1 ako je crvena */
-  var rek = [['', '', '', ''], ['Ugovor', '24 meseca', 'Prvi korak', 'Analiza'], ['Marža', '?', 'Marža', '42%'], ['Obećanje', '10x', 'Prvi test', '3 ponude'], ['ROAS', '5x', 'Tvoj profit', '0 €', 1], ['', '', 'Prvi korak', 'Analiza']];
+  var rek = [['', '', '', ''], ['Ugovor', '24 meseca', 'Prvi korak', 'Analiza'], ['Marža', '?', 'Marža', '42%'], ['Obećanje', '10x', 'Prvi test', '3 ponude'], ['ROAS', '8x', 'Tvoj profit', '0 €', 1], ['', '', 'Prvi korak', 'Analiza']];
   function act(k) {
     var a = $('rek-a').children, b = $('rek-s').children, r = rek[k];
     dK = k; duo.classList.remove('go'); duo.setAttribute('data-k', k);
@@ -640,6 +679,11 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
       el.replaceChild(f, c);
     });
   })(lit);
+
+  /* koliki ROAS: kazaljka obiđe obe strane i smiri se na 4–5x; na dodir reda ide na njega */
+  var mer = $('merac'), mb = [].slice.call(mer.querySelectorAll('button')), mT = [];
+  function kaz(b) { $('kazaljka').style.transform = 'rotate(' + b.dataset.u + 'deg)'; mb.forEach(function (o) { o.setAttribute('aria-pressed', o === b); }); mer.classList.toggle('mir', b === mb[0]); }
+  mb.forEach(function (b) { b.addEventListener('click', function () { mT.forEach(clearTimeout); mT = []; kaz(b); }); });
 
   /* koraci: linija se puni dok čitaš */
   var kor = [].slice.call($('koraci').children), kt = [];
@@ -696,12 +740,17 @@ main > .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:36
       if (el.id === 'heat' && hot < 0) heat(hts.length - 1);
     });
   }, { rootMargin: '0px 0px -5% 0px' });
-  all('main section > h2:not(.lit),main section > .lead,.pun > .wrap > h2,.pun > .wrap > .lead,.aud__t,.stats p,.calc__a,.res,.tile,.vs,.biram,.ne__t,.ne__l li,.ne__p,.steps li,.fit > div,.heat,.faq details,.cta__t,.chat .me,.itw', function (el) { el.classList.add('r'); ro.observe(el); });
+  all('main section > h2:not(.lit),main section > .lead,.pun > .wrap > h2,.pun > .wrap > .lead,.aud__t,.stats p,.calc__a,.res,.tile,.vs,.biram,.ne__t,.ne__l li,.ne__p,.steps li,.roas,.uti > div,.fit > div,.heat,.faq details,.cta__t,.chat .me,.itw', function (el) { el.classList.add('r'); ro.observe(el); });
+  var mo = new IntersectionObserver(function (es) {
+    if (!es[0].isIntersecting) return;
+    mo.disconnect(); mT = [[2, 250], [1, 1250], [0, 2350]].map(function (m) { return setTimeout(function () { kaz(mb[m[0]]); }, m[1]); });
+  }, { threshold: 0.8 });
+  mo.observe(mer.querySelector('.mer'));
   var lo = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('live', e.isIntersecting); }); });
-  all('.tile,.emb,.duo', function (el) { lo.observe(el); });
+  all('.tile,.emb,.duo,.roas', function (el) { lo.observe(el); });
 })();
 </script>
-<script>/* uzivo: 3d1e19565c */(function(){var v='3d1e19565c',radi=false;setInterval(function(){if(document.hidden||radi)return;radi=true;
+<script>/* uzivo: 5b9769ebbc */(function(){var v='5b9769ebbc',radi=false;setInterval(function(){if(document.hidden||radi)return;radi=true;
 fetch('verzija.txt?'+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():v}).then(function(t){t=t.trim();if(!t||t===v)return;
 return fetch(location.pathname,{cache:'reload'}).then(function(r){return r.text()}).then(function(h){if(h.indexOf('uzivo: '+t)>-1)location.reload()})}).catch(function(){}).then(function(){radi=false})},8000)})()</script>
 </body>
